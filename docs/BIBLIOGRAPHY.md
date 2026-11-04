@@ -1,14 +1,29 @@
 # Bibliography and sources
 
-Two kinds of sources feed this project, and they are treated differently:
+Where the method comes from. As the project evolves, every idea we take from someone else's work is
+listed here, with its status: **in use**, **planned**, or **studied** (read and compared, nothing taken yet).
 
-- **Method** (how to measure and decide): papers and books. They shape the code and the tests.
-- **Market voices** (analysts, essays, shows): their opinions are not trusted. Each dated call is
-  extracted, entered at publish time, resolved forward against the real price, and scored against an
-  analyst who always says LONG at the same horizon. A voice earns influence only through that record.
+Opinions from market analysts and news are never a source of method. They are treated as data: each dated
+call is entered when published, resolved against the real price later, and scored. A voice earns
+influence only through that record.
 
-Every source has a status: **in use**, **measured** (being scored, no influence yet), **planned**, or
-**noise** (excluded, with the reason).
+## Open-source projects
+
+These repositories shaped how we build, and we are grateful to their authors. We read them for ideas; none
+of their code runs in this project.
+
+| repository | what we learned | status |
+|---|---|---|
+| [karpathy/autoresearch](https://github.com/karpathy/autoresearch) | an unattended loop edits code against a fixed evaluation it cannot touch: the base of our improvement loops | in use |
+| [karpathy/llm-council](https://github.com/karpathy/llm-council) | models rank each other's answers blind before a final synthesis | in use (shadow test) |
+| [karpathy/nn-zero-to-hero](https://github.com/karpathy/nn-zero-to-hero) | train, dev and test discipline; start from the simplest baseline | in use |
+| [virattt/ai-hedge-fund](https://github.com/virattt/ai-hedge-fund) | agents with distinct roles and a tamper-evident decision record, close to our own design | studied |
+| [TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents) | bull and bear debate between agents; a reminder that a model already knows the future of past dates, so its decisions cannot be backtested honestly | studied |
+| [qrak/LLM_trader](https://github.com/qrak/LLM_trader) | the closest project to ours: code checks a model's claims against the numbers, and rejected signals are stored too | studied (storing rejected signals is planned) |
+| [freqtrade/freqtrade](https://github.com/freqtrade/freqtrade) | tests that catch indicators peeking at future data | planned |
+| [jesse-ai/jesse](https://github.com/jesse-ai/jesse) | shuffling trades to ask whether a result could be luck | planned |
+| [TA-Lib/ta-lib-python](https://github.com/TA-Lib/ta-lib-python), [bukosabino/ta](https://github.com/bukosabino/ta) | reference implementations to cross-check our indicators | planned |
+| [nautechsystems/nautilus_trader](https://github.com/nautechsystems/nautilus_trader) | execution design, for the real capital phase | studied |
 
 ## Measurement and statistics
 
@@ -25,9 +40,6 @@ Every source has a status: **in use**, **measured** (being scored, no influence 
 | Tetlock & Gardner (2015), *Superforecasting* | base rate first, then evidence; calibration | in use (thesis prompt) |
 | Kahneman, Sibony & Sunstein (2021), *Noise* | independent judgments before discussion | in use (theses before the vote) |
 | Lo (2004), "The Adaptive Markets Hypothesis", *J. Portfolio Management* | edges change with the regime | in use (E4 regime weights) |
-| Karpathy, `llm-council` (GitHub) | models rank each other's answers blind before a Manager agent synthesizes | proposed |
-| Karpathy, `autoresearch` (GitHub) | an unattended loop edits code against a fixed evaluation it cannot touch | in use |
-| Karpathy, *Neural Networks: Zero to Hero* (lectures) | train/dev/test discipline; start from the simplest baseline | proposed |
 
 ## Trading method and risk
 
@@ -50,21 +62,6 @@ Every source has a status: **in use**, **measured** (being scored, no influence 
 | Brunnermeier, Nagel & Pedersen (2008), "Carry Trades and Currency Crashes" | crowded carry crashes asymmetrically | in use (squeeze) |
 | Iyer (2022), "Cryptic Connections", IMF | crypto–equity correlation rose after 2020 | in use (tech equities reader) |
 | Cong, Li, Tang & Yang (2023), "Crypto Wash Trading", *Management Science* | small-venue volume is inflated | in use (large venues only) |
-
-## Market voices
-
-| voice | why | status |
-|---|---|---|
-| Benjamin Cowen (Into The Cryptoverse) | cycle and log-regression analysis with dated views | measured |
-| Rekt Capital | weekly levels, halving windows | measured |
-| Forward Guidance (show) | macro guests; each call credited to the guest who made it | measured |
-| Jordi Visser | AI / Nasdaq → crypto | measured |
-| Arthur Hayes (essays) | liquidity → crypto, explicit calls; known to talk his book | measured |
-| Michael Howell (Capital Wars) | global liquidity cycle | planned as a data method (most posts are paywalled: no calls extracted) |
-| Lyn Alden | global liquidity | planned as a data method (no full text in the public feed) |
-| Peter Schiff | anti-bitcoin rhetoric frequency, as a sentiment thermometer only | planned |
-| Hype channels (permanent bulls) | — | noise: no falsifiable calls; usable only as a contrarian thermometer |
-| Channels whose audience did not match the claimed owner | — | noise: possible impersonation, excluded |
 
 ## What we treat as noise
 

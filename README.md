@@ -20,7 +20,7 @@ Details and the criteria for moving on: [ROADMAP.md](ROADMAP.md).
 
 ## Where we are
 
-Latest results of the current test period (epoch E4), generated 2026-11-04 18:37 UTC. Each account started
+Latest results of the current test period (epoch E4), generated 2026-11-04 18:45 UTC. Each account started
 with 1,000 virtual USDT.
 
 | account | closed trades | net result (USDT) | return | win rate | expected result per trade (R) |
@@ -62,12 +62,23 @@ are compared with accounts that use no AI at all, like always long or following 
 | `base_dca` | Baseline: buys on a fixed weekly schedule |
 | `base_rr` | Baseline: the reward and risk filter with no council |
 
-More: [methodology](docs/METHODOLOGY.md) · [risk rules](docs/RISK.md) · [flow](docs/FLOW.md).
+More: [methodology](docs/METHODOLOGY.md) · [risk rules](docs/RISK.md) · [flow](docs/FLOW.md) ·
+[sources and inspiration](docs/BIBLIOGRAPHY.md).
+
+PnL day by day: [PNL.md](PNL.md).
+
+## Agent autonomy
+
+The direction of the project is a council that runs itself: agents that research, decide, review their
+own work, find their own mistakes and improve their own code, inside limits they cannot change. What
+agents already do alone, what still needs a person, and the next steps: [AUTONOMY.md](AUTONOMY.md).
 
 ## How it evolves
 
 The project improves in loops, and every loop leaves a public trace:
 
+- **Daily journal:** what changed in the code, the day's trades, which errors we found and how we solved
+  them: [journal/](journal/README.md).
 - **Test periods (epochs):** the rules are written down before a period starts and stay frozen during it,
   so results cannot be explained away afterwards. See pre-registrations/.
 - **Experiment log:** what each period tried, what failed and what changed:

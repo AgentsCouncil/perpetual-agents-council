@@ -46,8 +46,7 @@ evidence about returns.
 - **Changed:** macro and technical became observers; personas rewritten; five new observers on
   probation (Coinbase premium, US event risk, stablecoin supply, top traders vs crowd, liquidations);
   the evolving arm learns weights per market regime and its Manager agent reads a code-computed track record.
-  Analyst sources widened (Rekt Capital, Forward Guidance per guest, Jordi Visser, Arthur Hayes,
-  Michael Howell).
+  Analyst sources widened.
 - **Added inside the epoch (measurement only):** grounding report; results in R; publicly
   verifiable audit rows.
 - **Early observation (first day, not evidence):** no position in any epoch has reached its first

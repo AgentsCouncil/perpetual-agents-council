@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 340" width="760" role="img" aria-label="Cumulative realized paper result per account">
+<style>.bg{fill:#fcfcfb}.t{fill:#1f1f1e;font:13px system-ui,sans-serif}.m{fill:#62625c;font:12px system-ui,sans-serif}.g{stroke:#e4e3de;stroke-width:1}.z{stroke:#62625c;stroke-width:1}.s0{stroke:#2a78d6;fill:#2a78d6}.s1{stroke:#eb6834;fill:#eb6834}.s2{stroke:#1baf7a;fill:#1baf7a}.s3{stroke:#eda100;fill:#eda100}.s4{stroke:#e87ba4;fill:#e87ba4}@media (prefers-color-scheme:dark){.bg{fill:#1a1a19}.t{fill:#f0efec}.m{fill:#c3c2b7}.g{stroke:#3a3a37}.z{stroke:#c3c2b7}.s0{stroke:#3987e5;fill:#3987e5}.s1{stroke:#d95926;fill:#d95926}.s2{stroke:#199e70;fill:#199e70}.s3{stroke:#c98500;fill:#c98500}.s4{stroke:#d55181;fill:#d55181}}</style>
+<rect class="bg" width="760" height="340" rx="8"/>
+<line class="g" x1="56" x2="740" y1="255.0" y2="255.0"/>
+<text class="m" x="48" y="259.0" text-anchor="end">-10</text>
+<line class="g" x1="56" x2="740" y1="200.9" y2="200.9"/>
+<text class="m" x="48" y="204.9" text-anchor="end">-5</text>
+<line class="z" x1="56" x2="740" y1="146.7" y2="146.7"/>
+<text class="m" x="48" y="150.7" text-anchor="end">+0</text>
+<line class="g" x1="56" x2="740" y1="92.6" y2="92.6"/>
+<text class="m" x="48" y="96.6" text-anchor="end">+5</text>
+<text class="m" x="56.0" y="328" text-anchor="middle">Nov 01</text>
+<text class="m" x="740.0" y="328" text-anchor="middle">Nov 04</text>
+<path class="s0" d="M78.4 146.7 H78.4 V149.0 H87.0 V146.5 H121.5 V163.4 H149.0 V164.3 H211.9 V155.7 H438.5 V157.2 H469.5 V166.9 H500.5 V178.5 H626.3 V167.9 H738.3 V158.8" style="fill:none;stroke-width:2;stroke-linejoin:round;stroke-linecap:round"/>
+<circle class="s0" style="stroke:none" cx="61" cy="20" r="5"/><text class="t" x="71" y="24">council -1.12</text>
+<path class="s1" d="M56.0 146.7 H56.0 V145.3 H84.4 V139.7 H87.0 V159.1 H118.0 V167.8 H149.0 V168.7 H337.7 V166.0 H337.7 V166.0 H709.0 V164.6" style="fill:none;stroke-width:2;stroke-linejoin:round;stroke-linecap:round"/>
+<circle class="s1" style="stroke:none" cx="187.60000000000002" cy="20" r="5"/><text class="t" x="197.60000000000002" y="24">council_evolving -1.65</text>
+<path class="s2" d="M69.8 146.7 H69.8 V178.3 H162.0 V167.7 H191.2 V153.8 H242.1 V134.7 H251.6 V160.8 H267.1 V187.4 H270.5 V213.2 H290.3 V239.1 H398.9 V266.2 H521.2 V245.8 H541.9 V223.8 H586.7 V213.2 H613.4 V239.0 H614.2 V263.9 H614.2 V289.0 H659.9 V252.3 H734.8 V215.3 H738.3 V177.8" style="fill:none;stroke-width:2;stroke-linejoin:round;stroke-linecap:round"/>
+<circle class="s2" style="stroke:none" cx="379.0" cy="20" r="5"/><text class="t" x="389.0" y="24">base_long -2.87</text>
+<path class="s3" d="M162.0 146.7 H162.0 V136.1 H242.1 V117.0 H242.1 V107.9 H290.3 V77.0 H290.3 V103.0 H473.8 V128.7 H474.7 V117.1 H474.7 V143.5 H613.4 V169.1 H632.3 V195.2 H633.2 V183.8 H642.7 V168.5 H735.7 V138.8 H739.1 V109.8 H740.0 V85.0" style="fill:none;stroke-width:2;stroke-linejoin:round;stroke-linecap:round"/>
+<circle class="s3" style="stroke:none" cx="520.0" cy="20" r="5"/><text class="t" x="530.0" y="24">base_momentum +5.70</text>
+<path class="s4" d="M614.2 146.7 H614.2 V258.8" style="fill:none;stroke-width:2;stroke-linejoin:round;stroke-linecap:round"/>
+<circle class="s4" style="stroke:none" cx="61" cy="40" r="5"/><text class="t" x="71" y="44">base_rr -10.35</text>
+</svg>
