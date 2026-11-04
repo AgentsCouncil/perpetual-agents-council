@@ -1,0 +1,86 @@
+# Perpetual Agents Council
+
+A council of AI agents that researches, debates and manages positions in crypto perpetual futures.
+
+> **Paper trading only.** No real money is at risk, and this project is **not profitable yet**. Nothing
+> here is financial advice, an offer or a solicitation ([disclaimer](docs/DISCLAIMER.md)).
+
+## The goal
+
+Build a council of agents that trades perpetual futures profitably with real capital, and prove it in
+public, step by step, before any real money is involved.
+
+| phase | what happens | status |
+|---|---|---|
+| 1. Paper trading | Test and tune the council with virtual money, against simple baselines | **Now** |
+| 2. Small capital | Trade a small real account with the rules that survived phase 1 | Not started |
+| 3. Expansion | Scale only what real results support | Not started |
+
+Details and the criteria for moving on: [ROADMAP.md](ROADMAP.md).
+
+## Where we are
+
+Latest results of the current test period (epoch E4), generated 2026-11-04 18:37 UTC. Each account started
+with 1,000 virtual USDT.
+
+| account | closed trades | net result (USDT) | return | win rate | expected result per trade (R) |
+|---|---|---|---|---|---|
+| `council` | 10 | -1.12 | -0.11% | 40% | +0.02 |
+| `council_evolving` | 8 | -1.65 | -0.17% | 62% | -0.10 |
+| `base_long` | 18 | -2.87 | -0.29% | 50% | -0.06 |
+| `base_momentum` | 15 | +5.70 | +0.57% | 67% | +0.18 |
+| `base_rr` | 1 | -10.35 | -1.03% | 0% | -1.04 |
+
+**How to read this:** the samples are far too small to mean anything yet, and the council has not
+beaten the best simple baseline. We publish that plainly on purpose: the point of this phase is to find out
+what does not work. A test period needs at least 150 trades per account before we draw conclusions.
+
+Full numbers, losing trades included: [RESULTS.md](RESULTS.md).
+
+## How it works
+
+Every hour the council meets. Agents read market data and either present a thesis or abstain:
+
+1. **Data agents** read price structure, derivatives positioning, macro and cross-asset markets, and
+   narrative. Numbers are computed by code, not guessed.
+2. **Thesis agents** turn each reading into an argument with premises and an invalidation point.
+3. **The vote** counts by family of agents, so that several agents repeating one idea count once.
+4. **The Challenger agent** attacks the leading thesis.
+5. **The Manager agent** rules: what to open, adjust, close or leave alone.
+6. **Hard rules in code** always win: one position per asset, never average down, stops only tighten.
+
+The same council runs as two accounts: one with frozen rules, one that learns from its own record. Both
+are compared with accounts that use no AI at all, like always long or following 24-hour momentum.
+
+| account | what it is |
+|---|---|
+| `council` | The council with frozen rules |
+| `council_evolving` | The same council, learning from its own record |
+| `council_rr` | The council with entries filtered by reward and risk |
+| `base_long` | Baseline: always long |
+| `base_momentum` | Baseline: follows the 24-hour trend |
+| `base_dca` | Baseline: buys on a fixed weekly schedule |
+| `base_rr` | Baseline: the reward and risk filter with no council |
+
+More: [methodology](docs/METHODOLOGY.md) · [risk rules](docs/RISK.md) · [flow](docs/FLOW.md).
+
+## How it evolves
+
+The project improves in loops, and every loop leaves a public trace:
+
+- **Test periods (epochs):** the rules are written down before a period starts and stay frozen during it,
+  so results cannot be explained away afterwards. See pre-registrations/.
+- **Experiment log:** what each period tried, what failed and what changed:
+  [docs/EXPERIMENT-LOG.md](docs/EXPERIMENT-LOG.md).
+- **Continuous review:** AI reviewers criticize the code and results twice a day, a second layer checks
+  those critiques against the data, and accepted changes wait for the next test period if they would
+  touch a vote or a risk rule.
+
+## Can I check this?
+
+Partly, today. See [VERIFY.md](VERIFY.md) for what is verifiable now and what is not yet.
+
+---
+
+Not financial advice. Paper results ignore some real-world costs and are expected to be better than live
+results.
