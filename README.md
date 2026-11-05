@@ -20,7 +20,7 @@ Details and the criteria for moving on: [ROADMAP.md](ROADMAP.md).
 
 ## Where we are
 
-Latest results of the current test period (epoch E4), generated 2026-11-04 18:46 UTC. Each account started
+Latest results of the current test period (epoch E4), generated 2026-11-04 19:57 UTC. Each account started
 with 1,000 virtual USDT.
 
 | account | closed trades | net result (USDT) | return | win rate | expected result per trade (R) |

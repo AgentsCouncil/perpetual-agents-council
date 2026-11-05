@@ -20,8 +20,8 @@ flowchart TD
 
 ```mermaid
 flowchart LR
-    R[Results and code] --> CR[AI critic: twice a day]
-    CR --> MG[AI manager checks each critique against the data]
+    R[Results and code] --> CR[Critic agent: twice a day]
+    CR --> MG[Review agent checks each critique against the data]
     MG --> DEC{Does it touch a vote or a risk rule?}
     DEC -- no --> BUILD[Small change, tested, reviewed by a person]
     DEC -- yes --> NEXT[Waits for the next test period]

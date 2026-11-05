@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-04T18:46+00:00",
+  "generated": "2026-11-04T19:57+00:00",
   "current_epoch": "E4",
   "start_balance_per_arm": 1000.0,
   "by_epoch": {
@@ -331,6 +331,26 @@
       "stop_loss": 92.94,
       "leverage": 1.0,
       "opened": "2026-11-04T16:00+00:00"
+    },
+    {
+      "epoch": "E4",
+      "arm": "council",
+      "symbol": "BTCUSDT",
+      "side": "LONG",
+      "entry": 80332.3,
+      "stop_loss": 78181.25714285715,
+      "leverage": 1.0,
+      "opened": "2026-11-04T19:00+00:00"
+    },
+    {
+      "epoch": "E4",
+      "arm": "council_evolving",
+      "symbol": "BTCUSDT",
+      "side": "LONG",
+      "entry": 80332.3,
+      "stop_loss": 78181.25714285715,
+      "leverage": 1.0,
+      "opened": "2026-11-04T19:00+00:00"
     }
   ],
   "trades": [

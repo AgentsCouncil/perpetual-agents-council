@@ -1,6 +1,6 @@
 # Results
 
-Generated 2026-11-04T18:46+00:00 UTC from the experiment's database. Paper trading: fills at the candle price with taker fees and funding, no slippage model. Every closed position is listed in [results.json](results.json). R = profit or loss divided by the risk taken at entry.
+Generated 2026-11-04T19:57+00:00 UTC from the experiment's database. Paper trading: fills at the candle price with taker fees and funding, no slippage model. Every closed position is listed in [results.json](results.json). R = profit or loss divided by the risk taken at entry.
 
 Each epoch has its own pre-registration; numbers are only comparable within one epoch. Trades closed by an epoch change were cut by the experiment, not by the strategy.
 
@@ -44,3 +44,5 @@ Each epoch has its own pre-registration; numbers are only comparable within one 
 - base_momentum BTCUSDT LONG @ 80,405.20, stop 78,254.16, 1.0x, opened 2026-11-04T16:00+00:00 (E4)
 - base_long SOLUSDT LONG @ 96.94, stop 92.94, 1.0x, opened 2026-11-04T16:00+00:00 (E4)
 - base_momentum SOLUSDT LONG @ 96.94, stop 92.94, 1.0x, opened 2026-11-04T16:00+00:00 (E4)
+- council BTCUSDT LONG @ 80,332.30, stop 78,181.26, 1.0x, opened 2026-11-04T19:00+00:00 (E4)
+- council_evolving BTCUSDT LONG @ 80,332.30, stop 78,181.26, 1.0x, opened 2026-11-04T19:00+00:00 (E4)
