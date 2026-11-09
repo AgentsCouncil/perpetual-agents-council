@@ -20,16 +20,19 @@ Details and the criteria for moving on: [ROADMAP.md](ROADMAP.md).
 
 ## Where we are
 
-Latest results of the current test period (epoch E4), generated 2026-11-04 19:57 UTC. Each account started
+Latest results of the current test period (epoch E5), generated 2026-11-09 15:10 UTC. Each account started
 with 1,000 virtual USDT.
 
 | account | closed trades | net result (USDT) | return | win rate | expected result per trade (R) |
 |---|---|---|---|---|---|
-| `council` | 10 | -1.12 | -0.11% | 40% | +0.02 |
-| `council_evolving` | 8 | -1.65 | -0.17% | 62% | -0.10 |
-| `base_long` | 18 | -2.87 | -0.29% | 50% | -0.06 |
-| `base_momentum` | 15 | +5.70 | +0.57% | 67% | +0.18 |
-| `base_rr` | 1 | -10.35 | -1.03% | 0% | -1.04 |
+| `council` | 30 | -23.67 | -2.37% | 30% | -0.17 |
+| `council_evolving` | 30 | -4.87 | -0.49% | 37% | -0.08 |
+| `council_rr` | 1 | -10.41 | -1.04% | 0% | -1.05 |
+| `council_rules` | 21 | +1.79 | +0.18% | 48% | +0.05 |
+| `base_long` | 23 | -17.33 | -1.73% | 30% | -0.28 |
+| `base_momentum` | 20 | +5.05 | +0.51% | 45% | +0.06 |
+| `base_random` | 24 | +5.38 | +0.54% | 50% | +0.02 |
+| `base_rr` | 2 | -9.84 | -0.98% | 0% | -0.77 |
 
 **How to read this:** the samples are far too small to mean anything yet, and the council has not
 beaten the best simple baseline. We publish that plainly on purpose: the point of this phase is to find out
