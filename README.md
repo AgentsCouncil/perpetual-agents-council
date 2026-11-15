@@ -20,19 +20,19 @@ Details and the criteria for moving on: [ROADMAP.md](ROADMAP.md).
 
 ## Where we are
 
-Latest results of the current test period (epoch E5), generated 2026-11-09 15:10 UTC. Each account started
+Latest results of the current test period (epoch E5), generated 2026-11-13 10:53 UTC. Each account started
 with 1,000 virtual USDT.
 
 | account | closed trades | net result (USDT) | return | win rate | expected result per trade (R) |
 |---|---|---|---|---|---|
-| `council` | 30 | -23.67 | -2.37% | 30% | -0.17 |
-| `council_evolving` | 30 | -4.87 | -0.49% | 37% | -0.08 |
+| `council` | 64 | -49.53 | -4.95% | 30% | -0.19 |
+| `council_evolving` | 49 | -17.70 | -1.77% | 33% | -0.07 |
 | `council_rr` | 1 | -10.41 | -1.04% | 0% | -1.05 |
-| `council_rules` | 21 | +1.79 | +0.18% | 48% | +0.05 |
-| `base_long` | 23 | -17.33 | -1.73% | 30% | -0.28 |
-| `base_momentum` | 20 | +5.05 | +0.51% | 45% | +0.06 |
-| `base_random` | 24 | +5.38 | +0.54% | 50% | +0.02 |
-| `base_rr` | 2 | -9.84 | -0.98% | 0% | -0.77 |
+| `council_rules` | 33 | +17.44 | +1.74% | 64% | +0.22 |
+| `base_long` | 43 | -50.07 | -5.01% | 30% | -0.44 |
+| `base_momentum` | 34 | +3.94 | +0.39% | 44% | +0.00 |
+| `base_random` | 39 | +6.70 | +0.67% | 54% | +0.02 |
+| `base_rr` | 4 | -30.51 | -3.05% | 0% | -0.91 |
 
 **How to read this:** the samples are far too small to mean anything yet, and the council has not
 beaten the best simple baseline. We publish that plainly on purpose: the point of this phase is to find out
@@ -64,6 +64,8 @@ are compared with accounts that use no AI at all, like always long or following 
 | `base_momentum` | Baseline: follows the 24-hour trend |
 | `base_dca` | Baseline: buys on a fixed weekly schedule |
 | `base_rr` | Baseline: the reward and risk filter with no council |
+| `council_rules` | Baseline: the frozen council's vote traded as it is, with no Manager agent |
+| `base_random` | Baseline: a coin flip each hour |
 
 More: [methodology](docs/METHODOLOGY.md) · [risk rules](docs/RISK.md) · [flow](docs/FLOW.md) ·
 [sources and inspiration](docs/BIBLIOGRAPHY.md).
