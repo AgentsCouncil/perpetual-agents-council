@@ -20,18 +20,18 @@ Details and the criteria for moving on: [ROADMAP.md](ROADMAP.md).
 
 ## Where we are
 
-Latest results of the current test period (epoch E5), generated 2026-11-13 10:53 UTC. Each account started
+Latest results of the current test period (epoch E5), generated 2026-11-17 10:53 UTC. Each account started
 with 1,000 virtual USDT.
 
 | account | closed trades | net result (USDT) | return | win rate | expected result per trade (R) |
 |---|---|---|---|---|---|
-| `council` | 64 | -49.53 | -4.95% | 30% | -0.19 |
-| `council_evolving` | 49 | -17.70 | -1.77% | 33% | -0.07 |
+| `council` | 92 | -59.50 | -5.95% | 32% | -0.18 |
+| `council_evolving` | 68 | -2.66 | -0.27% | 41% | -0.00 |
 | `council_rr` | 1 | -10.41 | -1.04% | 0% | -1.05 |
-| `council_rules` | 33 | +17.44 | +1.74% | 64% | +0.22 |
-| `base_long` | 43 | -50.07 | -5.01% | 30% | -0.44 |
-| `base_momentum` | 34 | +3.94 | +0.39% | 44% | +0.00 |
-| `base_random` | 39 | +6.70 | +0.67% | 54% | +0.02 |
+| `council_rules` | 43 | +31.97 | +3.20% | 67% | +0.29 |
+| `base_long` | 61 | -69.43 | -6.94% | 31% | -0.42 |
+| `base_momentum` | 49 | +24.11 | +2.41% | 51% | +0.15 |
+| `base_random` | 57 | -0.58 | -0.06% | 49% | -0.03 |
 | `base_rr` | 4 | -30.51 | -3.05% | 0% | -0.91 |
 
 **How to read this:** the samples are far too small to mean anything yet, and the council has not
@@ -39,6 +39,7 @@ beaten the best simple baseline. We publish that plainly on purpose: the point o
 what does not work. A test period needs at least 150 trades per account before we draw conclusions.
 
 Full numbers, losing trades included: [RESULTS.md](RESULTS.md).
+What the system changed on its own, and what people changed: [LOOP-REPORT.md](LOOP-REPORT.md).
 
 ## How it works
 

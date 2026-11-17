@@ -50,3 +50,6 @@ Autonomy grows only inside these rules, whichever step we are on:
 
 The daily [journal](journal/README.md) records what agents did on their own each day, and what still
 needed a person.
+
+The [loop report](LOOP-REPORT.md), written by code from the trading database, counts what the system changed on
+its own over the last 30 days against what people changed, and whether each change helped.
