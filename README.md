@@ -20,24 +20,24 @@ Details and the criteria for moving on: [ROADMAP.md](ROADMAP.md).
 
 ## Where we are
 
-Latest results of the current test period (epoch E5), generated 2026-11-20 14:11 UTC. Each account started
+Latest results of the current test period (epoch E5), generated 2026-11-21 17:32 UTC. Each account started
 with 1,000 virtual USDT.
 
 | account | closed trades | net result (USDT) | return | win rate | expected result per trade (R) |
 |---|---|---|---|---|---|
-| `council` | 116 | -71.59 | -7.16% | 31% | -0.19 |
-| `council_evolving` | 78 | -6.06 | -0.61% | 42% | -0.01 |
+| `council` | 135 | -66.06 | -6.61% | 34% | -0.15 |
+| `council_evolving` | 92 | +129.23 | +12.92% | 47% | +0.06 |
 | `council_rr` | 2 | -20.64 | -2.06% | 0% | -1.04 |
-| `council_rules` | 54 | +34.69 | +3.47% | 67% | +0.27 |
-| `base_long` | 74 | -81.60 | -8.16% | 28% | -0.45 |
-| `base_momentum` | 60 | +15.70 | +1.57% | 47% | +0.05 |
-| `base_random` | 70 | -11.61 | -1.16% | 46% | -0.11 |
-| `base_rr` | 6 | -33.84 | -3.38% | 17% | -0.66 |
-| `base_trend` | 12 | +4.06 | +0.41% | 67% | +0.22 |
+| `council_rules` | 62 | +40.93 | +4.09% | 68% | +0.30 |
+| `base_long` | 81 | -94.98 | -9.50% | 26% | -0.50 |
+| `base_momentum` | 68 | +22.18 | +2.22% | 50% | +0.10 |
+| `base_random` | 75 | -10.51 | -1.05% | 47% | -0.10 |
+| `base_rr` | 7 | -43.72 | -4.37% | 14% | -0.71 |
+| `base_trend` | 20 | +10.02 | +1.00% | 70% | +0.32 |
 
-**How to read this:** the samples are far too small to mean anything yet, and the council has not
-beaten the best simple baseline. We publish that plainly on purpose: the point of this phase is to find out
-what does not work. A test period needs at least 150 trades per account before we draw conclusions.
+**How to read this:** `council_evolving` leads every simple baseline in net result (+129.23 USDT against +40.93 for `council_rules`), but not in expected result per trade: `base_trend` has +0.32R, the best council account +0.06R; `council` is at -66.06 USDT. The samples are still far too small to mean anything: a test period
+needs at least 150 trades per account before we draw conclusions, and a lead of a few days can vanish in one bad
+week. We publish every number, good or bad, on purpose: the point of this phase is to find out what does not work.
 
 Full numbers, losing trades included: [RESULTS.md](RESULTS.md).
 What the system changed on its own, and what people changed: [LOOP-REPORT.md](LOOP-REPORT.md).
@@ -68,6 +68,7 @@ are compared with accounts that use no AI at all, like always long or following 
 | `base_rr` | Baseline: the reward and risk filter with no council |
 | `council_rules` | Baseline: the frozen council's vote traded as it is, with no Manager agent |
 | `base_random` | Baseline: a coin flip each hour |
+| `base_trend` | Baseline: the side of the visible 4-hour, daily and weekly trend, nothing else |
 
 More: [methodology](docs/METHODOLOGY.md) · [risk rules](docs/RISK.md) · [flow](docs/FLOW.md) ·
 [sources and inspiration](docs/BIBLIOGRAPHY.md).
