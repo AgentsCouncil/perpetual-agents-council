@@ -53,6 +53,40 @@ evidence about returns.
   target yet. Exits come from epoch changes, horizons and stops tightened by the Manager agent. See the open
   question below.
 
+## Phase 1: E5 (from 2026-11-05, running)
+
+Pre-registered in [pre-registrations/E5.md](../pre-registrations/E5.md). The frozen account keeps its
+sealed rules; the learning account changes only through experiments, one lever at a time, each listed with
+its result in the loop report. What the first three weeks taught:
+
+### What the frozen account showed
+
+- **Exits threw the winners away.** A replay of the learning account's 96 board trades on 15-minute candles:
+  closing half at the first target and moving the stop to entry earned **+0.04R** a trade; letting the
+  winner run (stop to entry at +1.5R, then 2R behind the best price, up to 7 days) would have earned
+  **+0.87R**. Positive in both halves of the period and for every asset; a tenth of the trades made 62% of
+  the result. Across 286 distinct council signals: +0.06R against +0.85R.
+- **The side mattered more than anything.** In a falling market, the council's longs lost under every exit
+  rule tested; its shorts carried the result.
+- **BTC, ETH and SOL stop together.** Three shorts were stopped within two hours in one squeeze: risk on one
+  side of the board is one bet, whatever the asset.
+
+### Experiments on the learning account
+
+| lever | what it changes | outcome so far |
+|---|---|---|
+| shock filter, liquidation-aware stops, confluence, close gate, trend floor, trend calibration, near max pain, stop floor | entries, stops and which reader is trusted where | each +0.19R to +0.36R a trade against the frozen account over 15-34 trades, but they ran together and the learning account already led the frozen one by about 0.3R a trade, so the judge now subtracts that lead (from 2026-11-23) |
+| target reach | targets no further than price measurably moves in the horizon | -0.11R against the frozen account: kept off |
+| trend book, thesis book, core campaigns | slower books beside the hourly board | running, judged on their own record |
+| risk x4 on the board, then x2 and x4 on the trend book | more of the balance at risk | ended: a brake halved it after a 10% fall from the peak, which kept the wins small |
+| runner exits | the replay's exit rule above | started 2026-11-25 |
+| risk by grade | 7.5% / 5% / 2.5% of the balance to the stop for grades A / B / C, at most 10%, halved 25% under the peak, at most 10% on one side of the board | started 2026-11-25. In the replay, flat 10% risk ended at 716 from 1,000 with a 63% fall; by grade at 1,637 with a 23% fall |
+| cycle panel | the Manager agent reads BTC's place in its cycle as data ([studies](STUDIES.md)) | started 2026-11-25 |
+| size by cycle phase | a side that has not paid in this phase of a bear market opens smaller | prepared, not started |
+
+Risk levels like these are possible only because this is paper money: the point is to learn what a
+well-founded trade can carry. They are not a recommendation for real capital.
+
 ## Open questions
 
 1. **Entries or exits?** Across E2–E4 no trade reached TP1, and the board tightened stops by hand 11
@@ -63,4 +97,7 @@ evidence about returns.
 
    This is still a sample of 25 trades.
 2. **Is the SHORT bias a reading or a flaw?** Tracked by the grounding and proficiency reports.
-3. **Does learning help?** H2 (evolving vs frozen) needs the full 21 days.
+3. **Does learning help?** The learning account leads the frozen one in E5 (see the results), but its
+   experiments overlap and the sample is small. The primary question of E5 is read after 8 weeks and 200 trades.
+4. **Does the cycle change the right size?** The studies say the short's edge fades late in a bear market;
+   the cycle experiments measure whether the Manager agent and the sizing can use that.

@@ -18,9 +18,9 @@ Every part of that sentence is tested separately, because each can fail on its o
 ## Design
 
 **Paper trading on live data.** Prices, order books, funding, open interest, options and on-chain
-data are read live from public sources. Orders are simulated at the candle price, with taker fees on
-both sides and funding charged while a position is open. Slippage is not modelled yet (see
-Limitations).
+data are read live from public sources. Orders are simulated on the candles, with taker fees on
+both sides, 2 bps lost on every market fill, a stop past the candle's open filled at the open, the
+funding that really settled, and liquidation modelled.
 
 **Arms.** Independent paper accounts of 1,000 USDT, fed by the same market data:
 
@@ -28,7 +28,11 @@ Limitations).
 - `council_evolving`: the same board, whose vote weights, mutes, playbook and track-record brief
   adapt daily from its own forward results (rules fixed in the pre-registration);
 - `base_long` (always long), `base_momentum` (direction of the last 24 h), `base_dca` (scheduled
-  buying): no intelligence, same stop/target engine. A board that cannot beat these is not useful.
+  buying), `base_random`, `base_trend` and `council_rules` (the vote with no Manager agent): no AI in
+  the decision, same stop/target engine. A board that cannot beat these is not useful.
+
+How the parts fit together: [ARCHITECTURE.md](ARCHITECTURE.md). Research on the cycle and liquidity:
+[STUDIES.md](STUDIES.md).
 
 **The board.** Every hour each reader agent either states a thesis (side, conviction, probability,
 premises with numbers, invalidation, horizon) or abstains. Readers vote **by family** (price
@@ -74,17 +78,20 @@ The study measures several layers:
 ## What counts as evidence
 
 - Only forward results: nothing is backtested into the record.
-- A minimum duration per epoch (E4: 21 days), no early stopping on a good streak.
+- A minimum duration per epoch (E5: 8 weeks and 200 trades), no early stopping on a good streak.
 - Small samples are labelled as such in every report. Under roughly 30 trades per arm, or fewer than
   8 independent samples for an IC, numbers are reported but not interpreted.
-- The number of variants tried is public (one per epoch), so readers can discount the best result
-  for multiple testing (deflated Sharpe ratio).
+- The number of variants tried is public: one per epoch for the frozen account, and every experiment
+  of the learning account with its result, so readers can discount the best result for multiple
+  testing (deflated Sharpe ratio).
 
 ## Limitations
 
-- **Paper fills.** No slippage, no partial fills, no exchange outages. Results will be worse live.
-- **Small accounts.** Positions risk 0.4–0.75% of a 1,000 USDT balance; absolute PnL is small by
-  design. The unit that matters is R.
+- **Paper fills.** A fixed 2 bps of slippage, no partial fills, no exchange outages. Results will be
+  worse live.
+- **Paper risk.** The frozen account risks 0.5-2% of a 1,000 USDT balance per trade; the learning
+  account tests up to 10% as an experiment. The unit that compares methods is R; money shows what size
+  does to it.
 - **Short history.** Early epochs lasted about one day each while structural bugs were being found.
   Their results are reported but carry no statistical weight.
 - **Free data.** Some sources fail or rate-limit; a reader whose source failed abstains and the

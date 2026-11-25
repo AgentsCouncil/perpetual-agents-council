@@ -21,53 +21,40 @@ page describes how risk is measured, how it is used today, and what the next des
 5. **Survival first, then growth.** Drawdown circuit breakers stop an arm before a bad streak becomes
    ruin, and every stop of an arm is published with a post-mortem.
 
-## Current rules (epoch E4, pre-registered)
+## Current rules of the frozen account (epoch E5, pre-registered)
 
 | rule | value |
 |---|---|
-| risk to the stop, consensus vote | 0.75% of the arm's balance |
-| risk to the stop, majority vote | 0.40% (halved if the Manager agent approves at reduced size) |
-| stop | 1.3–2.0 ATR by regime, or behind the last swing if 1.0–2.5 ATR away |
-| targets | TP1 at 1R closes 50% and moves the stop to breakeven; TP2 at 2.4–3.5 ATR, scaled by conviction |
-| minimum reward/risk | 1.3 on the final target, 1.0 on the partial-exit average |
-| leverage | follows from the stop distance, capped at 5x |
-| exposure | one position per asset; correlated same-side positions shrink the size |
-| adds | only to a winner at ≥ 0.5R, at most 2, stop to the total's breakeven |
-| daily circuit breaker | no new positions after −5% in 24 h |
-| Manager agent | may hold, add, reduce, close or tighten a stop; stops only tighten |
+| risk to the stop by grade | A 2%, B 1%, C 0.5% of the balance; A only on consensus with three families |
+| leverage | never chosen: it follows from the stop, capped by mode (scalp 50x, swing 5x, position 3x), with the stop always inside the liquidation price |
+| exits | the first target closes half and moves the stop to entry; stops only tighten |
+| exposure | one board position per asset; correlated same-side positions shrink the size |
+| fills | a stop past the candle's open fills at the open; every market fill loses 2 bps; funding is what really settled; liquidation is modelled |
+| pause | no new positions after -15% in 24 hours |
 
-## What the data says so far (25 board trades, pilot phase, not evidence)
+## The learning account: risk as an experiment
 
-- No trade reached TP1 in E2–E4.
-- The mean exit was about −0.1R. Most positions were closed by epoch changes or their horizon
-  before volatility could reach the targets.
-- The exit replay runs the same entries under other exit rules:
-  - **For the baselines (long),** epoch-end closes cut winners. Left alone, several would have made
-    +0.45 to +0.57R.
-  - **For the council (mostly short),** the Manager agent's tightened stops cut losses. With the original
-    stop, most of those entries would have lost the full 1R.
+Paper money exists to learn what a well-founded trade can carry, so the learning account tests far larger
+risk than the frozen one, each change as an experiment with its evidence written first:
 
-  The council's problem so far is the side it took, not how it exited.
-
-## Proposed next design (not active, needs approval and its own pre-registration)
-
-Proposed as a new parallel arm, `council_rr`, fed by the same theses, so the frozen arm stays
-comparable. It is described in DECISIONS.md. In short:
-
-| component | proposal |
+| lever | value |
 |---|---|
-| entry gate | structural reward/risk ≥ 2.5 after fees; target at the nearest opposing structure; stop at technical invalidation |
-| backing | the price-structure family must support the side; flow-only setups are logged, not traded |
-| clock | no horizon close; time stop if not ≥ +0.5R after 48 h; maximum 10 days; positions survive epoch changes |
-| exits | stop to breakeven at +1.5R, then trail 3 ATR(4h) behind the extreme |
-| Manager agent | may close only when a pre-written, data-checkable invalidation fires |
-| size | fixed 1% of equity to the stop; total open risk ≤ 3% |
-| pyramiding | add 0.5R at +1R and +2R, only after the stop keeps total risk ≤ the initial 1R |
-| circuit breakers | −6% from peak halves risk; −10% stops the arm and publishes a post-mortem |
-| Kelly | not before 100 trades; then a quarter of Kelly on the lower confidence bound of expectancy |
+| risk by grade | A 7.5%, B 5%, C 2.5% of the balance to the stop; never above 10%; halved while the account is 25% or more under its peak |
+| one side of the board | at most 10% of the balance at risk on one side, all assets together (BTC, ETH and SOL stop together) |
+| exits | no half at the first target: the stop goes to entry at +1.5R and then trails 2R behind the best price, for up to 7 days |
+| size by cycle phase | prepared, not started: a side that has not paid in this phase of a bear market opens at half or a quarter ([studies](STUDIES.md)) |
 
-Each component has its own kill criterion. Matching baselines (`base_long_rr`, `base_momentum_rr`)
-run on the same exit engine, so "beating long-only" cannot be an artefact of exits.
+## What the data says so far
+
+- In E2-E4 no trade reached its first target; exits came from epoch changes and horizons.
+- In E5, a replay of the learning account's 96 board trades on 15-minute candles found the exits, not the
+  entries, threw the result away: +0.04R a trade with half closed at the first target, +0.87R letting
+  winners run. Ten percent of the trades made 62% of the result.
+- Size multiplies whatever edge exists. From 1,000 USDT in the same replay, a flat 10% risk per trade ended
+  at 716 after a 63% fall, because the three assets stop together; risk by grade ended at 1,637 with a 23%
+  fall.
+- The exit replay of the earlier epochs and the reward/risk account
+  (`council_rr`) keep measuring the same questions on their own.
 
 ## How many trades a claim needs
 
