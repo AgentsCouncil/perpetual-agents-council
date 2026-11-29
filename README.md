@@ -20,25 +20,25 @@ Details and the criteria for moving on: [ROADMAP.md](ROADMAP.md).
 
 ## Where we are
 
-Latest results of the current test period (epoch E5), generated 2026-11-25 19:39 UTC. Each account started
+Latest results of the current test period (epoch E5), generated 2026-11-27 09:35 UTC. Each account started
 with 1,000 virtual USDT.
 
 | account | closed trades | net result (USDT) | return | win rate | expected result per trade (R) |
 |---|---|---|---|---|---|
-| `council` | 169 | -67.36 | -6.74% | 35% | -0.12 |
-| `council_ai3` | 2 | +26.13 | +2.61% | 100% | +1.31 |
-| `council_evolving` | 110 | +64.03 | +6.40% | 43% | +0.02 |
-| `council_ai2` | 9 | -29.04 | -2.90% | 11% | -0.21 |
-| `council_planner` | 3 | -0.39 | -0.04% | 33% | -0.01 |
-| `council_rr` | 4 | -40.97 | -4.10% | 0% | -1.04 |
-| `council_rules` | 76 | +31.60 | +3.16% | 61% | +0.17 |
-| `base_long` | 98 | -92.65 | -9.27% | 31% | -0.40 |
-| `base_momentum` | 85 | +15.94 | +1.59% | 47% | +0.04 |
-| `base_random` | 92 | -6.96 | -0.70% | 47% | -0.06 |
-| `base_rr` | 8 | -42.49 | -4.25% | 25% | -0.61 |
-| `base_trend` | 35 | +14.19 | +1.42% | 63% | +0.25 |
+| `council` | 178 | -71.28 | -7.13% | 34% | -0.13 |
+| `council_ai3` | 6 | -31.85 | -3.19% | 50% | +0.00 |
+| `council_evolving` | 113 | +36.18 | +3.62% | 42% | +0.01 |
+| `council_ai2` | 13 | -110.13 | -11.01% | 8% | -0.40 |
+| `council_planner` | 5 | -5.96 | -0.60% | 40% | -0.56 |
+| `council_rr` | 5 | -50.96 | -5.10% | 0% | -1.04 |
+| `council_rules` | 81 | +27.27 | +2.73% | 58% | +0.14 |
+| `base_long` | 101 | -85.74 | -8.57% | 33% | -0.36 |
+| `base_momentum` | 92 | +8.90 | +0.89% | 45% | -0.01 |
+| `base_random` | 98 | -9.00 | -0.90% | 46% | -0.08 |
+| `base_rr` | 9 | -42.48 | -4.25% | 33% | -0.54 |
+| `base_trend` | 42 | +4.95 | +0.50% | 52% | +0.09 |
 
-**How to read this:** `council_evolving` leads every simple baseline in net result (+64.03 USDT against +31.60 for `council_rules`), but not in expected result per trade: `council_ai3` has +1.31R, the best council account +0.02R; `council` is at -67.36 USDT. The samples are still far too small to mean anything: a test period
+**How to read this:** `council_evolving` leads every simple baseline in net result (+36.18 USDT against +27.27 for `council_rules`), but not in expected result per trade: `council_rules` has +0.14R, the best council account +0.01R; `council` is at -71.28 USDT. The samples are still far too small to mean anything: a test period
 needs at least 150 trades per account before we draw conclusions, and a lead of a few days can vanish in one bad
 week. We publish every number, good or bad, on purpose: the point of this phase is to find out what does not work.
 

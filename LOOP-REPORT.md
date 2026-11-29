@@ -1,28 +1,28 @@
 # Loop report
 
-Written by code from the trading database as of 2026-11-25, covering the last 30 days. Paper trading: no real money is at stake, and nothing here is a track record.
+Written by code from the trading database as of 2026-11-27, covering the last 30 days. Paper trading: no real money is at stake, and nothing here is a track record.
 
 This page separates what the system changed **on its own** from what **people** changed, and shows whether the changes helped. The loop changes settings inside bounds fixed in advance; it does not write or ship code. Code is changed by people working with an AI assistant, and every change to the control account's code is sealed with a written reason: a test fails while the code and the last seal differ, so no such change goes live unnoticed.
 
 ## In short
 
-- Changes made by the loop on its own: **74**.
-- Decisions made by people: **97** (experiments started or stopped by hand, and changes to the control account's code), plus **165** code changes shipped (improvements and fixes).
-- Experiments started by the loop: **2** of 37. Most experiments are still started by people: this is the step the loop has yet to earn.
+- Changes made by the loop on its own: **78**.
+- Decisions made by people: **100** (experiments started or stopped by hand, and changes to the control account's code), plus **174** code changes shipped (improvements and fixes).
+- Experiments started by the loop: **2** of 38. Most experiments are still started by people: this is the step the loop has yet to earn.
 
 ## What the loop changed on its own
 
 | what | how many | what it means |
 |---|---|---|
-| New versions of the learning account's reader weights | 38 | Once a day each reader is weighed again by its own record: right more often, more weight. |
-| Readers muted or brought back | 13 | A reader no better than chance on enough cases leaves the vote, and comes back when its record recovers. |
+| New versions of the learning account's reader weights | 40 | Once a day each reader is weighed again by its own record: right more often, more weight. |
+| Readers muted or brought back | 16 | A reader no better than chance on enough cases leaves the vote, and comes back when its record recovers. |
 | Experiments judged by code | 9 | At the end of its sample an experiment is kept if it beat the control account and undone if it lost; no person decides. |
 | Experiments started by the loop | 2 | The market audit starts one when a finding stays open for two days. |
 | Experiments the loop proposed and the bounds refused | 0 | Outside the limits set in advance, so not started. |
-| Playbook updates | 17 | Lessons from closed trades consolidated into rules the learning account reads. |
+| Playbook updates | 19 | Lessons from closed trades consolidated into rules the learning account reads. |
 | Health alerts | 8 | The self check found something stopped or repeating and said so. |
-| Market audit findings | 56 | Days on which the audit flagged money left on the table, fee drag or flows against a position. |
-| Improvement proposals written by the self review | 32 | 17 expired, 6 pending, 3 deferred, 3 rejected, 3 resolved. A proposal expires when its evidence no longer holds. |
+| Market audit findings | 62 | Days on which the audit flagged money left on the table, fee drag or flows against a position. |
+| Improvement proposals written by the self review | 35 | 17 expired, 9 rejected, 6 deferred, 3 resolved. A proposal expires when its evidence no longer holds. |
 
 Readers muted or brought back:
 
@@ -41,6 +41,9 @@ Readers muted or brought back:
 | 2026-11-13 | leverage | muted |
 | 2026-11-18 | price | muted |
 | 2026-11-18 | tech equities | back in the vote |
+| 2026-11-26 | price | back in the vote |
+| 2026-11-26 | squeeze | muted |
+| 2026-11-27 | tech equities | muted |
 
 ## Experiments: what changed and whether it helped
 
@@ -85,6 +88,7 @@ Each experiment changes one setting of the learning account only, with a hypothe
 | 35 | the board's risk follows the grade: a real share of the balance on the best-founded trades | `7.5/5/2.5` | 2026-11-25 | people | active | - | - |
 | 36 | one ceiling for the open risk on one side, since BTC, ETH and SOL move together | `0.10` | 2026-11-25 | people | active | - | - |
 | 37 | the Manager reads BTC's place in its four-year cycle, measured from public data | `on` | 2026-11-25 | people | active | - | - |
+| 38 | with the daily trend, the Manager agent does not close by hand: the stop, the targets, the horizon or the vote turning end the trade | `on` | 2026-11-27 | people | active | - | - |
 
 Experiments run side by side, so a result is shared with the others that ran at the same time; each one is judged on the trades it changed where that can be told apart.
 
@@ -94,19 +98,19 @@ Mean R per closed trade, with the number of trades. The learning account should 
 
 | account | 2026-W44 | 2026-W45 | 2026-W46 | 2026-W47 | 2026-W48 |
 |---|---|---|---|---|---|
-| learning account (`council_evolving`) | -0.00 (4) | -0.07 (32) | +0.05 (37) | +0.12 (26) | -0.05 (7) |
-| control account (`council`) | -0.13 (6) | -0.02 (36) | -0.24 (58) | -0.09 (62) | -0.02 (23) |
-| vote alone, no Manager agent (`council_rules`) | - | +0.32 (17) | +0.29 (23) | +0.23 (25) | -0.43 (11) |
-| trend follower (`base_trend`) | - | - | - | +0.27 (23) | +0.20 (12) |
-| momentum rule (`base_momentum`) | +0.02 (6) | +0.15 (34) | +0.14 (27) | -0.04 (28) | -0.24 (14) |
-| random side (`base_random`) | - | +0.15 (19) | -0.14 (32) | -0.16 (27) | +0.01 (14) |
-| always long (`base_long`) | -0.13 (7) | -0.16 (39) | -0.57 (37) | -0.35 (28) | -0.14 (14) |
+| learning account (`council_evolving`) | -0.00 (4) | -0.07 (32) | +0.05 (37) | +0.12 (26) | -0.19 (10) |
+| control account (`council`) | -0.13 (6) | -0.02 (36) | -0.24 (58) | -0.09 (62) | -0.07 (32) |
+| vote alone, no Manager agent (`council_rules`) | - | +0.32 (17) | +0.29 (23) | +0.23 (25) | -0.43 (16) |
+| trend follower (`base_trend`) | - | - | - | +0.27 (23) | -0.14 (19) |
+| momentum rule (`base_momentum`) | +0.02 (6) | +0.15 (34) | +0.14 (27) | -0.04 (28) | -0.35 (21) |
+| random side (`base_random`) | - | +0.15 (19) | -0.14 (32) | -0.16 (27) | -0.07 (20) |
+| always long (`base_long`) | -0.13 (7) | -0.16 (39) | -0.57 (37) | -0.35 (28) | +0.07 (17) |
 
 ## What people changed
 
-- Experiments started by people: 35; stopped by people before their sample was in: 9.
-- Changes to the control account's code, each sealed with a written reason: 53, on 14 days.
-- Code changes shipped per week: 2026-W44: 22, 2026-W45: 70, 2026-W46: 25, 2026-W47: 35, 2026-W48: 13.
+- Experiments started by people: 36; stopped by people before their sample was in: 9.
+- Changes to the control account's code, each sealed with a written reason: 55, on 15 days.
+- Code changes shipped per week: 2026-W44: 22, 2026-W45: 70, 2026-W46: 25, 2026-W47: 35, 2026-W48: 22.
 
 ## The loops that run on their own
 
