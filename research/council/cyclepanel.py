@@ -78,11 +78,17 @@ class Btc:
         mts, mvs = ar.s["mvrv"]
         mv = dict(zip(mts, mvs))
         self.d = [(day(t - DAY), p, p / mv[t] if mv.get(t) else None) for t, p in zip(pts, pvs)]   # (date, close, realized)
+        # the realized price comes out a day or two after the close: the last published one stands in for the days
+        # still missing at the end (a None there stopped the panel on 2026-11-26/27); history is left as it is
+        last = next((i for i in range(len(self.d) - 1, -1, -1) if self.d[i][2]), None)
+        if last is not None:
+            self.d[last + 1:] = [(d, c, self.d[last][2]) for d, c, _ in self.d[last + 1:]]
         self.w = [r for r in self.d if r[0].weekday() == 6]
         wc = [r[1] for r in self.w]
         self.rsi = {n: rsi_series(wc, n) for n in RSI_N}
         self.sma = {n: sma_series(wc, n) for n in (50, 200)}
         self.wdates = [r[0] for r in self.w]
+        self.rsi_d = rsi_series([r[1] for r in self.d], 14)       # the daily RSI(14), for the oversold-day signal below
 
     def wi(self, d: dt.date) -> int:
         """Index of the last weekly close on or before d."""
@@ -329,6 +335,7 @@ def daily_table(ar: archive.Archive, b: Btc) -> list[dict]:
         rows.append({
             "i": i, "date": d, "price": p, "rp": rp, "dd": p / ath - 1, "since_top": (d - ath_d).days,
             "rsi200": b.rsi[200][w], "rsi50": b.rsi[50][w], "rsi20": b.rsi[20][w], "rsi7": b.rsi[7][w],
+            "rsi14d_min10": min((x for x in b.rsi_d[max(0, i - 9):i + 1] if x is not None), default=None),
             "hash_cap": hs[i] is not None and hl[i] is not None and hs[i] < hl[i],
             "funding7": statistics.fmean(fund) if fund else None,
             "fng": ar.asof("fng", t) if t > ts_of(dt.date(2018, 2, 3)) else None,
@@ -344,6 +351,9 @@ SIGNALS = {
     "rsi50w<=46.5": lambda r: r["rsi50"] is not None and r["rsi50"] <= 46.5,
     "rsi20w<=37": lambda r: r["rsi20"] is not None and r["rsi20"] <= 37,
     "rsi7w<=20": lambda r: r["rsi7"] is not None and r["rsi7"] <= 20,
+    # 2026-11-27 study (Binance spot from 2017): 7 episodes; 90 days later up in 5 of 6, but a lower close came within
+    # 30 days in 4 of 7 (-3% to -43%): a turn in time, rarely the low of the day it fires
+    "rsi14d<=20 (10d)": lambda r: r["rsi14d_min10"] is not None and r["rsi14d_min10"] <= 20,
     "drawdown>=70%": lambda r: r["dd"] <= -0.70,
     "330d+ since top": lambda r: r["since_top"] >= 330,
     "hash capitulation": lambda r: r["hash_cap"],
@@ -508,6 +518,9 @@ def read(ar: "archive.Archive | None" = None) -> dict:
     rows = daily_table(ar, b)
     now = rows[-1]
     d, price, rp = b.d[-1]
+    # the realized price is published a day or two after the close: a missing one stopped the panel on 2026-11-26/27,
+    # so the last published one stands in (it moves a fraction of a percent a day)
+    rp = rp or next((r[2] for r in reversed(b.d) if r[2]), None) or price
     top = dt.date.fromisoformat(cur["top"])
     lo = cur["prev_bottom"]
     tests = dict(SIGNALS)

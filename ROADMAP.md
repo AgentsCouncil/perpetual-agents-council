@@ -24,7 +24,7 @@ To leave this phase, all of this has to be true in a test period that was regist
 ### Where we are on the way
 
 We publish the road, not only the destination. Today none of the exit conditions is met: the accounts
-have tens of trades, not 150. `council_evolving` leads every simple baseline in net result (+36.18 USDT against +27.27 for `council_rules`), but not in expected result per trade: `council_rules` has +0.14R, the best council account +0.01R; `council` is at -71.28 USDT. The losses and the errors behind them stay in the record. What we do about it, in this order:
+have tens of trades, not 150. `council_evolving` leads every simple baseline in net result (+41.17 USDT against +23.75 for `council_rules`), but not in expected result per trade: `council_rules` has +0.11R, the best council account +0.01R; `council` is at -74.35 USDT. The losses and the errors behind them stay in the record. What we do about it, in this order:
 
 1. **Find our own errors first.** Every bad result is traced to a cause: a bug, a rule, a reading, or
    luck. Bugs are fixed in every account; a rule changes only in the learning account.
