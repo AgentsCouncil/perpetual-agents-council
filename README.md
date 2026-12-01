@@ -20,26 +20,26 @@ Details and the criteria for moving on: [ROADMAP.md](ROADMAP.md).
 
 ## Where we are
 
-Latest results of the current test period (epoch E5), generated 2026-11-30 12:39 UTC. Each account started
+Latest results of the current test period (epoch E5), generated 2026-12-01 02:02 UTC. Each account started
 with 1,000 virtual USDT.
 
 | account | closed trades | net result (USDT) | return | win rate | expected result per trade (R) |
 |---|---|---|---|---|---|
-| `council` | 193 | -74.35 | -7.43% | 36% | -0.12 |
+| `council` | 201 | -75.00 | -7.50% | 36% | -0.12 |
 | `council_ai3` | 7 | -37.28 | -3.73% | 43% | -0.05 |
 | `council_code` | 2 | -16.12 | -1.61% | 0% | -0.27 |
 | `council_evolving` | 119 | +41.17 | +4.12% | 45% | +0.01 |
 | `council_ai2` | 15 | -117.09 | -11.71% | 13% | -0.38 |
-| `council_planner` | 10 | +5.21 | +0.52% | 50% | +0.10 |
+| `council_planner` | 11 | +17.14 | +1.71% | 55% | +0.18 |
 | `council_rr` | 5 | -50.96 | -5.10% | 0% | -1.04 |
-| `council_rules` | 92 | +23.75 | +2.38% | 59% | +0.11 |
-| `base_long` | 114 | -84.91 | -8.49% | 36% | -0.31 |
-| `base_momentum` | 106 | -9.50 | -0.95% | 41% | -0.09 |
-| `base_random` | 110 | -10.89 | -1.09% | 46% | -0.08 |
+| `council_rules` | 95 | +27.83 | +2.78% | 60% | +0.12 |
+| `base_long` | 117 | -88.35 | -8.83% | 36% | -0.32 |
+| `base_momentum` | 110 | -15.56 | -1.56% | 40% | -0.12 |
+| `base_random` | 114 | -13.44 | -1.34% | 46% | -0.08 |
 | `base_rr` | 9 | -42.48 | -4.25% | 33% | -0.54 |
-| `base_trend` | 49 | +3.95 | +0.40% | 53% | +0.07 |
+| `base_trend` | 51 | +6.16 | +0.62% | 55% | +0.09 |
 
-**How to read this:** `council_evolving` leads every simple baseline in net result (+41.17 USDT against +23.75 for `council_rules`), but not in expected result per trade: `council_rules` has +0.11R, the best council account +0.01R; `council` is at -74.35 USDT. The samples are still far too small to mean anything: a test period
+**How to read this:** `council_evolving` leads every simple baseline in net result (+41.17 USDT against +27.83 for `council_rules`), but not in expected result per trade: `council_planner` has +0.18R, the best council account +0.01R; `council` is at -75.00 USDT. The samples are still far too small to mean anything: a test period
 needs at least 150 trades per account before we draw conclusions, and a lead of a few days can vanish in one bad
 week. We publish every number, good or bad, on purpose: the point of this phase is to find out what does not work.
 
@@ -84,6 +84,9 @@ Research on BTC's cycle, global liquidity and the phases of a bear market, with 
 again: [docs/STUDIES.md](docs/STUDIES.md) · [research/](research/README.md).
 
 PnL day by day: [PNL.md](PNL.md).
+
+Side study: [a code-only strategy swarm](studies/STRATEGY-SWARM.md) trades two paper accounts next to the
+council, with no AI and no vote, to check whether the council's agents add anything over simple code.
 
 ## Agent autonomy
 
