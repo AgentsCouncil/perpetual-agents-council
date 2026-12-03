@@ -27,3 +27,5 @@
 {"date": "2026-11-29", "seq": 42215, "head": "8eceab9e3af5c185e65f221dfa7b723bd98cc26943ab1f8744da5668c8d2fbc1", "added": 1533, "epoch": "E5"}
 {"date": "2026-11-30", "seq": 44006, "head": "0281531bf9bff76c1db20011c650acc31542c278b42665a3454333bd4ff2d546", "added": 1791, "epoch": "E5"}
 {"date": "2026-12-01", "seq": 45699, "head": "da5f3b964cce534247801b3d1eed8816a5d6c6be336c95e0ca45658a46000389", "added": 1693, "epoch": "E5"}
+{"date": "2026-12-02", "seq": 47480, "head": "52006010b725a856b531f7b9bed7e7ca2d96a10c8e1612664d38e3b659db3914", "added": 1781, "epoch": "E5"}
+{"date": "2026-12-03", "seq": 49334, "head": "b1657aa48510d24ec9eb6c2b2648b4a5a31156f54d50739814c193c71bc2e8de", "added": 1854, "epoch": "E5"}
