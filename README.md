@@ -20,26 +20,26 @@ Details and the criteria for moving on: [ROADMAP.md](ROADMAP.md).
 
 ## Where we are
 
-Latest results of the current test period (epoch E5), generated 2026-12-05 02:05 UTC. Each account started
+Latest results of the current test period (epoch E5), generated 2026-12-06 18:59 UTC. Each account started
 with 1,000 virtual USDT.
 
 | account | closed trades | net result (USDT) | return | win rate | expected result per trade (R) |
 |---|---|---|---|---|---|
-| `council` | 223 | -59.25 | -5.92% | 39% | -0.08 |
+| `council` | 236 | -62.77 | -6.28% | 39% | -0.08 |
 | `council_ai3` | 7 | -37.28 | -3.73% | 43% | -0.05 |
-| `council_code` | 8 | +218.24 | +21.82% | 38% | +0.98 |
-| `council_evolving` | 145 | +53.46 | +5.35% | 46% | +0.01 |
+| `council_code` | 9 | +308.71 | +30.87% | 44% | +1.15 |
+| `council_evolving` | 152 | +34.07 | +3.41% | 44% | -0.02 |
 | `council_ai2` | 15 | -117.09 | -11.71% | 13% | -0.38 |
 | `council_planner` | 15 | +9.05 | +0.91% | 47% | +0.01 |
 | `council_rr` | 8 | +9.14 | +0.91% | 38% | +0.14 |
-| `council_rules` | 111 | +47.05 | +4.70% | 62% | +0.18 |
-| `base_long` | 138 | -105.34 | -10.53% | 34% | -0.34 |
-| `base_momentum` | 129 | +1.47 | +0.15% | 44% | -0.04 |
-| `base_random` | 133 | -8.30 | -0.83% | 48% | -0.05 |
+| `council_rules` | 115 | +49.51 | +4.95% | 63% | +0.19 |
+| `base_long` | 143 | -106.12 | -10.61% | 34% | -0.33 |
+| `base_momentum` | 133 | +4.10 | +0.41% | 45% | -0.02 |
+| `base_random` | 138 | -6.79 | -0.68% | 49% | -0.04 |
 | `base_rr` | 10 | -5.79 | -0.58% | 40% | -0.10 |
-| `base_trend` | 69 | +23.82 | +2.38% | 59% | +0.19 |
+| `base_trend` | 74 | +23.86 | +2.39% | 59% | +0.20 |
 
-**How to read this:** `council_code` leads every simple baseline both in net result (+218.24 USDT) and in expected result per trade (`council_code`, +0.98R); `council_ai2` is at -117.09 USDT. The samples are still far too small to mean anything: a test period
+**How to read this:** `council_code` leads every simple baseline both in net result (+308.71 USDT) and in expected result per trade (`council_code`, +1.15R); `council_ai2` is at -117.09 USDT. The samples are still far too small to mean anything: a test period
 needs at least 150 trades per account before we draw conclusions, and a lead of a few days can vanish in one bad
 week. We publish every number, good or bad, on purpose: the point of this phase is to find out what does not work.
 
