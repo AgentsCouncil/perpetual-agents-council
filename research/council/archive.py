@@ -135,7 +135,7 @@ def fetch_yahoo() -> dict:
     for k, sym in YAHOO.items():
         r = S.get(f"https://query1.finance.yahoo.com/v8/finance/chart/{sym}",
                   params={"interval": "1d", "period1": -631152000, "period2": int(time.time())},
-                  headers={"User-Agent": "Mozilla/5.0"}, timeout=60).json()["chart"]["result"][0]
+                  headers={"User-Agent": "council-archive/1.0 (research)"}, timeout=60).json()["chart"]["result"][0]
         closes = r["indicators"]["quote"][0]["close"]
         out[k] = [((int(t) // 86400) * DAY + DAY, v) for t, c in zip(r["timestamp"], closes)
                   if (v := _num(c)) is not None]

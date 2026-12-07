@@ -1,6 +1,6 @@
 # PnL evolution
 
-Paper trading, virtual money. Each account started with 1,000 USDT. Current test period: epoch E5. Generated 2026-12-06 18:59 UTC.
+Paper trading, virtual money. Each account started with 1,000 USDT. Current test period: epoch E5. Generated 2026-12-07 12:36 UTC.
 
 Realized results only: open positions count when they close. The samples are too small to mean anything yet.
 
@@ -42,6 +42,7 @@ Realized results only: open positions count when they close. The samples are too
 | 2026-12-04 | +2.65 | -67.66 | +36.75 | +5.88 | -6.47 | +7.89 | +36.69 | +2.60 | +8.07 |
 | 2026-12-05 | -0.13 | -4.77 | 0.00 | +5.18 | -2.53 | +2.83 | 0.00 | +0.45 | +2.90 |
 | 2026-12-06 | -3.40 | -14.63 | 0.00 | -2.72 | +1.75 | -0.20 | 0.00 | +1.06 | -2.86 |
-| **total** | **-62.77** | **+34.07** | **+9.14** | **+49.51** | **-106.12** | **+4.10** | **-5.79** | **-6.79** | **+23.86** |
+| 2026-12-07 | -1.44 | +38.80 | 0.00 | -4.57 | +1.96 | +1.42 | 0.00 | +2.18 | -2.68 |
+| **total** | **-64.21** | **+72.86** | **+9.14** | **+44.93** | **-104.15** | **+5.52** | **-5.79** | **-4.61** | **+21.17** |
 
 Every trade is listed in [results.json](results.json), and the summary by account in [RESULTS.md](RESULTS.md).

@@ -20,24 +20,29 @@ Details and the criteria for moving on: [ROADMAP.md](ROADMAP.md).
 
 ## Where we are
 
-Latest results of the current test period (epoch E5), generated 2026-12-06 18:59 UTC. Each account started
-with 1,000 virtual USDT.
+Latest results of the current test period (epoch E5), generated 2026-12-07 12:36 UTC. Each account started
+with 1,000 virtual USDT. `council_evolving` trades several books on one balance: its first row is the whole
+account, the rows under it split that same result by book. The board meetings row is the one behind the decisions
+published in the meeting minutes and on chain.
 
 | account | closed trades | net result (USDT) | return | win rate | expected result per trade (R) |
 |---|---|---|---|---|---|
-| `council` | 236 | -62.77 | -6.28% | 39% | -0.08 |
+| `council` | 239 | -64.21 | -6.42% | 38% | -0.08 |
 | `council_ai3` | 7 | -37.28 | -3.73% | 43% | -0.05 |
 | `council_code` | 9 | +308.71 | +30.87% | 44% | +1.15 |
-| `council_evolving` | 152 | +34.07 | +3.41% | 44% | -0.02 |
+| `council_evolving` (whole account) | 155 | +72.86 | +7.29% | 45% | -0.01 |
+| &nbsp;&nbsp;↳ board meetings (the published decisions) | 106 | +189.51 | +18.95% | 47% | +0.09 |
+| &nbsp;&nbsp;↳ theses book | 43 | -125.92 | -12.59% | 40% | -0.28 |
+| &nbsp;&nbsp;↳ trend book | 6 | +9.27 | +0.93% | 33% | +0.04 |
 | `council_ai2` | 15 | -117.09 | -11.71% | 13% | -0.38 |
-| `council_planner` | 15 | +9.05 | +0.91% | 47% | +0.01 |
+| `council_planner` | 16 | +3.50 | +0.35% | 44% | -0.02 |
 | `council_rr` | 8 | +9.14 | +0.91% | 38% | +0.14 |
-| `council_rules` | 115 | +49.51 | +4.95% | 63% | +0.19 |
-| `base_long` | 143 | -106.12 | -10.61% | 34% | -0.33 |
-| `base_momentum` | 133 | +4.10 | +0.41% | 45% | -0.02 |
-| `base_random` | 138 | -6.79 | -0.68% | 49% | -0.04 |
+| `council_rules` | 117 | +44.93 | +4.49% | 62% | +0.17 |
+| `base_long` | 144 | -104.15 | -10.42% | 35% | -0.33 |
+| `base_momentum` | 135 | +5.52 | +0.55% | 45% | -0.02 |
+| `base_random` | 139 | -4.61 | -0.46% | 49% | -0.04 |
 | `base_rr` | 10 | -5.79 | -0.58% | 40% | -0.10 |
-| `base_trend` | 74 | +23.86 | +2.39% | 59% | +0.20 |
+| `base_trend` | 76 | +21.17 | +2.12% | 58% | +0.17 |
 
 **How to read this:** `council_code` leads every simple baseline both in net result (+308.71 USDT) and in expected result per trade (`council_code`, +1.15R); `council_ai2` is at -117.09 USDT. The samples are still far too small to mean anything: a test period
 needs at least 150 trades per account before we draw conclusions, and a lead of a few days can vanish in one bad
