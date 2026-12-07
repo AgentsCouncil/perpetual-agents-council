@@ -20,7 +20,7 @@ Details and the criteria for moving on: [ROADMAP.md](ROADMAP.md).
 
 ## Where we are
 
-Latest results of the current test period (epoch E5), generated 2026-12-07 16:35 UTC. Each account started
+Latest results of the current test period (epoch E5), generated 2026-12-07 19:03 UTC. Each account started
 with 1,000 virtual USDT. `council_evolving` is the learning council, the core of the project: its row counts only
 what its board meetings decided, the decisions published in the meeting minutes and on chain. The other accounts are
 simultaneous experiments and baselines, run to find what could be adapted to it.
@@ -48,9 +48,9 @@ simultaneous experiments and baselines, run to find what could be adapted to it.
 | `experiment_theses` (theses experiment) | 43 | -125.92 | -12.59% | 40% | -0.28 |
 | `experiment_trend` (trend experiment) | 6 | +9.27 | +0.93% | 33% | +0.04 |
 
-**How to read this:** `council_code` leads every simple baseline both in net result (+308.71 USDT) and in expected result per trade (`council_code`, +1.15R); `council_ai2` is at -117.09 USDT. The samples are still far too small to mean anything: a test period
-needs at least 150 trades per account before we draw conclusions, and a lead of a few days can vanish in one bad
-week. We publish every number, good or bad, on purpose: the point of this phase is to find out what does not work.
+**How to read this:** `council_code` leads every simple baseline both in net result (+308.71 USDT) and in expected result per trade (`council_code`, +1.15R); `council_ai2` is at -117.09 USDT. The samples are still far too small to mean anything: the current
+period's pre-registration reads its results only after 8 weeks and 200 trades, and a lead of a few days can vanish in
+one bad week. We publish every number, good or bad, on purpose: the point of this phase is to find out what does not work.
 
 Full numbers, losing trades included: [RESULTS.md](RESULTS.md).
 What the system changed on its own, and what people changed: [LOOP-REPORT.md](LOOP-REPORT.md).

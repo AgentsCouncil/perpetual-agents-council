@@ -7,7 +7,7 @@ This page separates what the system changed **on its own** from what **people** 
 ## In short
 
 - Changes made by the loop on its own: **74**.
-- Decisions made by people: **126** (experiments started or stopped by hand, and changes to the control account's code), plus **126** code changes shipped (improvements and fixes).
+- Decisions made by people: **130** (experiments started or stopped by hand, and changes to the control account's code), plus **130** code changes shipped (improvements and fixes).
 - Experiments started by the loop: **2** of 40. Most experiments are still started by people: this is the step the loop has yet to earn.
 
 ## What the loop changed on its own
@@ -115,8 +115,8 @@ Mean R per closed trade, with the number of trades. The learning account should 
 ## What people changed
 
 - Experiments started by people: 38; stopped by people before their sample was in: 9.
-- Changes to the control account's code, each sealed with a written reason: 79, on 24 days.
-- Code changes shipped per week: 2026-W46: 25, 2026-W47: 35, 2026-W48: 30, 2026-W49: 30, 2026-W50: 6.
+- Changes to the control account's code, each sealed with a written reason: 83, on 24 days.
+- Code changes shipped per week: 2026-W46: 25, 2026-W47: 35, 2026-W48: 30, 2026-W49: 30, 2026-W50: 10.
 
 ## The loops that run on their own
 

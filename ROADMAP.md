@@ -16,15 +16,16 @@ What we are testing:
 
 To leave this phase, all of this has to be true in a test period that was registered in advance:
 
-- at least 150 trades per account;
+- at least 150 trades per account, and never fewer than the period's own pre-registration sets (E5: 8 weeks and
+  200 trades);
 - the lower bound of the confidence interval of expected profit per trade is above zero, after costs;
 - the result beats the simple baselines;
 - the result does not depend on one lucky market regime.
 
 ### Where we are on the way
 
-We publish the road, not only the destination. Today none of the exit conditions is met: the accounts
-have tens of trades, not 150. `council_code` leads every simple baseline both in net result (+308.71 USDT) and in expected result per trade (`council_code`, +1.15R); `council_ai2` is at -117.09 USDT. The losses and the errors behind them stay in the record. What we do about it, in this order:
+We publish the road, not only the destination. Today none of the exit conditions is met: no account
+has yet the weeks and the trades its test period requires. `council_code` leads every simple baseline both in net result (+308.71 USDT) and in expected result per trade (`council_code`, +1.15R); `council_ai2` is at -117.09 USDT. The losses and the errors behind them stay in the record. What we do about it, in this order:
 
 1. **Find our own errors first.** Every bad result is traced to a cause: a bug, a rule, a reading, or
    luck. Bugs are fixed in every account; a rule changes only in the learning account.

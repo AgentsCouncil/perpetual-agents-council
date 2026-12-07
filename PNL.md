@@ -1,6 +1,6 @@
 # PnL evolution
 
-Paper trading, virtual money. Each account started with 1,000 USDT. Current test period: epoch E5. Generated 2026-12-07 16:35 UTC.
+Paper trading, virtual money. Each account started with 1,000 USDT. Current test period: epoch E5. Generated 2026-12-07 19:03 UTC.
 
 Realized results only: open positions count when they close. The samples are too small to mean anything yet. `council_evolving` is the learning council (its board meetings only); the `experiment_` columns are the simultaneous experiments, apart.
 
