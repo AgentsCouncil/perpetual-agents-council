@@ -20,29 +20,33 @@ Details and the criteria for moving on: [ROADMAP.md](ROADMAP.md).
 
 ## Where we are
 
-Latest results of the current test period (epoch E5), generated 2026-12-07 12:36 UTC. Each account started
-with 1,000 virtual USDT. `council_evolving` trades several books on one balance: its first row is the whole
-account, the rows under it split that same result by book. The board meetings row is the one behind the decisions
-published in the meeting minutes and on chain.
+Latest results of the current test period (epoch E5), generated 2026-12-07 16:35 UTC. Each account started
+with 1,000 virtual USDT. `council_evolving` is the learning council, the core of the project: its row counts only
+what its board meetings decided, the decisions published in the meeting minutes and on chain. The other accounts are
+simultaneous experiments and baselines, run to find what could be adapted to it.
 
 | account | closed trades | net result (USDT) | return | win rate | expected result per trade (R) |
 |---|---|---|---|---|---|
-| `council` | 239 | -64.21 | -6.42% | 38% | -0.08 |
+| **`council_evolving` (the learning council)** | 106 | +189.51 | +18.95% | 47% | +0.09 |
+| `council` | 240 | -60.66 | -6.07% | 39% | -0.08 |
 | `council_ai3` | 7 | -37.28 | -3.73% | 43% | -0.05 |
 | `council_code` | 9 | +308.71 | +30.87% | 44% | +1.15 |
-| `council_evolving` (whole account) | 155 | +72.86 | +7.29% | 45% | -0.01 |
-| &nbsp;&nbsp;↳ board meetings (the published decisions) | 106 | +189.51 | +18.95% | 47% | +0.09 |
-| &nbsp;&nbsp;↳ theses book | 43 | -125.92 | -12.59% | 40% | -0.28 |
-| &nbsp;&nbsp;↳ trend book | 6 | +9.27 | +0.93% | 33% | +0.04 |
 | `council_ai2` | 15 | -117.09 | -11.71% | 13% | -0.38 |
 | `council_planner` | 16 | +3.50 | +0.35% | 44% | -0.02 |
 | `council_rr` | 8 | +9.14 | +0.91% | 38% | +0.14 |
 | `council_rules` | 117 | +44.93 | +4.49% | 62% | +0.17 |
-| `base_long` | 144 | -104.15 | -10.42% | 35% | -0.33 |
-| `base_momentum` | 135 | +5.52 | +0.55% | 45% | -0.02 |
-| `base_random` | 139 | -4.61 | -0.46% | 49% | -0.04 |
+| `base_long` | 146 | -103.14 | -10.31% | 36% | -0.32 |
+| `base_momentum` | 136 | +6.85 | +0.68% | 46% | -0.02 |
+| `base_random` | 141 | -5.50 | -0.55% | 49% | -0.04 |
 | `base_rr` | 10 | -5.79 | -0.58% | 40% | -0.10 |
-| `base_trend` | 76 | +21.17 | +2.12% | 58% | +0.17 |
+| `base_trend` | 78 | +19.37 | +1.94% | 56% | +0.16 |
+
+**Simultaneous experiments.** Strategies tested next to the learning council, outside its meetings, to find what could later be adapted to it. Until the next epoch they size their positions from the learning arm's capital; their results never enter `council_evolving`'s numbers.
+
+| account | closed trades | net result (USDT) | return | win rate | expected result per trade (R) |
+|---|---|---|---|---|---|
+| `experiment_theses` (theses experiment) | 43 | -125.92 | -12.59% | 40% | -0.28 |
+| `experiment_trend` (trend experiment) | 6 | +9.27 | +0.93% | 33% | +0.04 |
 
 **How to read this:** `council_code` leads every simple baseline both in net result (+308.71 USDT) and in expected result per trade (`council_code`, +1.15R); `council_ai2` is at -117.09 USDT. The samples are still far too small to mean anything: a test period
 needs at least 150 trades per account before we draw conclusions, and a lead of a few days can vanish in one bad
@@ -69,7 +73,8 @@ are compared with accounts that use no AI at all, like always long or following 
 | account | what it is |
 |---|---|
 | `council` | The council with frozen rules |
-| `council_evolving` | The same council, learning from its own record |
+| `council_evolving` | **The learning council, the main account:** the same council, learning from its own record |
+| `experiment_theses`, `experiment_trend`, `experiment_core` | Simultaneous experiments next to the learning council, outside its meetings: the Strategist agent's theses, a weekly trend rule, a months-long campaign |
 | `council_rr` | The council with entries filtered by reward and risk |
 | `base_long` | Baseline: always long |
 | `base_momentum` | Baseline: follows the 24-hour trend |

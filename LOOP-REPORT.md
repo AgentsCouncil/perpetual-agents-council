@@ -7,7 +7,7 @@ This page separates what the system changed **on its own** from what **people** 
 ## In short
 
 - Changes made by the loop on its own: **74**.
-- Decisions made by people: **125** (experiments started or stopped by hand, and changes to the control account's code), plus **125** code changes shipped (improvements and fixes).
+- Decisions made by people: **126** (experiments started or stopped by hand, and changes to the control account's code), plus **126** code changes shipped (improvements and fixes).
 - Experiments started by the loop: **2** of 40. Most experiments are still started by people: this is the step the loop has yet to earn.
 
 ## What the loop changed on its own
@@ -104,19 +104,19 @@ Mean R per closed trade, with the number of trades. The learning account should 
 
 | account | 2026-W45 | 2026-W46 | 2026-W47 | 2026-W48 | 2026-W49 | 2026-W50 |
 |---|---|---|---|---|---|---|
-| learning account (`council_evolving`) | +0.14 (9) | +0.05 (37) | +0.12 (26) | -0.17 (11) | +1.49 (5) | +0.47 (2) |
-| control account (`council`) | -0.13 (13) | -0.24 (58) | -0.09 (62) | -0.04 (44) | +0.06 (46) | -0.23 (3) |
+| learning account (`council_evolving`) | +0.21 (8) | +0.05 (37) | +0.12 (26) | -0.17 (11) | +1.49 (5) | +0.47 (2) |
+| control account (`council`) | -0.13 (13) | -0.24 (58) | -0.09 (62) | -0.04 (44) | +0.06 (46) | +0.25 (4) |
 | vote alone, no Manager agent (`council_rules`) | +0.23 (11) | +0.29 (23) | +0.23 (25) | -0.32 (26) | +0.51 (24) | -0.85 (2) |
-| trend follower (`base_trend`) | - | - | +0.27 (23) | -0.07 (25) | +0.38 (26) | -0.82 (2) |
-| momentum rule (`base_momentum`) | +0.07 (13) | +0.14 (27) | -0.04 (28) | -0.46 (34) | +0.22 (28) | +0.12 (2) |
-| random side (`base_random`) | +0.18 (13) | -0.14 (32) | -0.16 (27) | -0.07 (32) | +0.09 (28) | +0.86 (1) |
-| always long (`base_long`) | -0.24 (13) | -0.57 (37) | -0.35 (28) | +0.06 (30) | -0.42 (29) | +0.86 (1) |
+| trend follower (`base_trend`) | - | - | +0.27 (23) | -0.07 (25) | +0.38 (26) | -0.58 (4) |
+| momentum rule (`base_momentum`) | +0.13 (10) | +0.14 (27) | -0.04 (28) | -0.46 (34) | +0.22 (28) | +0.25 (3) |
+| random side (`base_random`) | +0.20 (12) | -0.14 (32) | -0.16 (27) | -0.07 (32) | +0.09 (28) | +0.17 (3) |
+| always long (`base_long`) | -0.24 (13) | -0.57 (37) | -0.35 (28) | +0.06 (30) | -0.42 (29) | +0.43 (3) |
 
 ## What people changed
 
 - Experiments started by people: 38; stopped by people before their sample was in: 9.
-- Changes to the control account's code, each sealed with a written reason: 78, on 24 days.
-- Code changes shipped per week: 2026-W46: 25, 2026-W47: 35, 2026-W48: 30, 2026-W49: 30, 2026-W50: 5.
+- Changes to the control account's code, each sealed with a written reason: 79, on 24 days.
+- Code changes shipped per week: 2026-W46: 25, 2026-W47: 35, 2026-W48: 30, 2026-W49: 30, 2026-W50: 6.
 
 ## The loops that run on their own
 
