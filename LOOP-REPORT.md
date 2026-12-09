@@ -1,28 +1,28 @@
 # Loop report
 
-Written by code from the trading database as of 2026-12-07, covering the last 30 days. Paper trading: no real money is at stake, and nothing here is a track record.
+Written by code from the trading database as of 2026-12-09, covering the last 30 days. Paper trading: no real money is at stake, and nothing here is a track record.
 
 This page separates what the system changed **on its own** from what **people** changed, and shows whether the changes helped. The loop changes settings inside bounds fixed in advance; it does not write or ship code. Code is changed by people working with an AI assistant, and every change to the control account's code is sealed with a written reason: a test fails while the code and the last seal differ, so no such change goes live unnoticed.
 
 ## In short
 
-- Changes made by the loop on its own: **74**.
-- Decisions made by people: **130** (experiments started or stopped by hand, and changes to the control account's code), plus **130** code changes shipped (improvements and fixes).
+- Changes made by the loop on its own: **77**.
+- Decisions made by people: **132** (experiments started or stopped by hand, and changes to the control account's code), plus **133** code changes shipped (improvements and fixes).
 - Experiments started by the loop: **2** of 40. Most experiments are still started by people: this is the step the loop has yet to earn.
 
 ## What the loop changed on its own
 
 | what | how many | what it means |
 |---|---|---|
-| New versions of the learning account's reader weights | 31 | Once a day each reader is weighed again by its own record: right more often, more weight. |
-| Readers muted or brought back | 20 | A reader no better than chance on enough cases leaves the vote, and comes back when its record recovers. |
+| New versions of the learning account's reader weights | 33 | Once a day each reader is weighed again by its own record: right more often, more weight. |
+| Readers muted or brought back | 22 | A reader no better than chance on enough cases leaves the vote, and comes back when its record recovers. |
 | Experiments judged by code | 9 | At the end of its sample an experiment is kept if it beat the control account and undone if it lost; no person decides. |
 | Experiments started by the loop | 2 | The market audit starts one when a finding stays open for two days. |
 | Experiments the loop proposed and the bounds refused | 0 | Outside the limits set in advance, so not started. |
-| Playbook updates | 23 | Lessons from closed trades consolidated into rules the learning account reads. |
+| Playbook updates | 24 | Lessons from closed trades consolidated into rules the learning account reads. |
 | Health alerts | 9 | The self check found something stopped or repeating and said so. |
-| Market audit findings | 77 | Days on which the audit flagged money left on the table, fee drag or flows against a position. |
-| Improvement proposals written by the self review | 41 | 18 expired, 13 rejected, 7 deferred, 3 resolved. A proposal expires when its evidence no longer holds. |
+| Market audit findings | 79 | Days on which the audit flagged money left on the table, fee drag or flows against a position. |
+| Improvement proposals written by the self review | 42 | 18 expired, 13 rejected, 7 deferred, 3 resolved, 1 pending. A proposal expires when its evidence no longer holds. |
 
 Readers muted or brought back:
 
@@ -48,6 +48,8 @@ Readers muted or brought back:
 | 2026-12-02 | price | back in the vote |
 | 2026-12-04 | tech equities | muted |
 | 2026-12-05 | leverage | muted |
+| 2026-12-08 | derivatives | back in the vote |
+| 2026-12-09 | derivatives | muted |
 
 ## Experiments: what changed and whether it helped
 
@@ -102,21 +104,21 @@ Experiments run side by side, so a result is shared with the others that ran at 
 
 Mean R per closed trade, with the number of trades. The learning account should pull ahead of the control account if the changes help; the baselines show what the market gave anyone.
 
-| account | 2026-W45 | 2026-W46 | 2026-W47 | 2026-W48 | 2026-W49 | 2026-W50 |
-|---|---|---|---|---|---|---|
-| learning account (`council_evolving`) | +0.21 (8) | +0.05 (37) | +0.12 (26) | -0.17 (11) | +1.49 (5) | +0.47 (2) |
-| control account (`council`) | -0.13 (13) | -0.24 (58) | -0.09 (62) | -0.04 (44) | +0.06 (46) | +0.25 (4) |
-| vote alone, no Manager agent (`council_rules`) | +0.23 (11) | +0.29 (23) | +0.23 (25) | -0.32 (26) | +0.51 (24) | -0.85 (2) |
-| trend follower (`base_trend`) | - | - | +0.27 (23) | -0.07 (25) | +0.38 (26) | -0.58 (4) |
-| momentum rule (`base_momentum`) | +0.13 (10) | +0.14 (27) | -0.04 (28) | -0.46 (34) | +0.22 (28) | +0.25 (3) |
-| random side (`base_random`) | +0.20 (12) | -0.14 (32) | -0.16 (27) | -0.07 (32) | +0.09 (28) | +0.17 (3) |
-| always long (`base_long`) | -0.24 (13) | -0.57 (37) | -0.35 (28) | +0.06 (30) | -0.42 (29) | +0.43 (3) |
+| account | 2026-W46 | 2026-W47 | 2026-W48 | 2026-W49 | 2026-W50 |
+|---|---|---|---|---|---|
+| learning account (`council_evolving`) | +0.10 (35) | +0.12 (26) | -0.17 (11) | +1.49 (5) | +0.14 (3) |
+| control account (`council`) | -0.18 (54) | -0.09 (62) | -0.04 (44) | +0.06 (46) | -0.12 (21) |
+| vote alone, no Manager agent (`council_rules`) | +0.58 (19) | +0.23 (25) | -0.32 (26) | +0.51 (24) | -0.06 (8) |
+| trend follower (`base_trend`) | - | +0.27 (23) | -0.07 (25) | +0.38 (26) | -0.25 (8) |
+| momentum rule (`base_momentum`) | +0.28 (23) | -0.04 (28) | -0.46 (34) | +0.22 (28) | +0.04 (8) |
+| random side (`base_random`) | -0.08 (27) | -0.16 (27) | -0.07 (32) | +0.09 (28) | +0.13 (7) |
+| always long (`base_long`) | -0.64 (33) | -0.35 (28) | +0.06 (30) | -0.42 (29) | +0.12 (7) |
 
 ## What people changed
 
 - Experiments started by people: 38; stopped by people before their sample was in: 9.
-- Changes to the control account's code, each sealed with a written reason: 83, on 24 days.
-- Code changes shipped per week: 2026-W46: 25, 2026-W47: 35, 2026-W48: 30, 2026-W49: 30, 2026-W50: 10.
+- Changes to the control account's code, each sealed with a written reason: 85, on 26 days.
+- Code changes shipped per week: 2026-W46: 25, 2026-W47: 35, 2026-W48: 30, 2026-W49: 30, 2026-W50: 13.
 
 ## The loops that run on their own
 

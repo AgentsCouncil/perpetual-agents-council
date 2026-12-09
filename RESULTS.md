@@ -1,6 +1,6 @@
 # Results
 
-Generated 2026-12-07T19:03+00:00 UTC from the experiment's database. Paper trading: fills at the candle price with taker fees and funding. From E5, market fills also lose 2 bps and a stop past the candle's open fills at the open. Every closed position is listed in [results.json](results.json). R = profit or loss divided by the risk taken at entry.
+Generated 2026-12-09T09:44+00:00 UTC from the experiment's database. Paper trading: fills at the candle price with taker fees and funding. From E5, market fills also lose 2 bps and a stop past the candle's open fills at the open. Every closed position is listed in [results.json](results.json). R = profit or loss divided by the risk taken at entry.
 
 Each epoch has its own pre-registration; numbers are only comparable within one epoch. Trades closed by an epoch change were cut by the experiment, not by the strategy. `council_evolving` is the learning council: only what its board meetings decided.
 
@@ -37,19 +37,19 @@ Each epoch has its own pre-registration; numbers are only comparable within one 
 
 | account | trades | net PnL (USDT) | win rate | expectancy (R) | avg win / loss (R) | profit factor | MFE capture | reached a target | board stop moves | cut by epoch end |
 |---|---|---|---|---|---|---|---|---|---|---|
-| base_long | 146 | -103.14 | 36% | -0.32 | +0.65 / -0.85 | 0.42 | -50% | 36 | 0 | 0 |
-| base_momentum | 136 | +6.85 | 46% | -0.02 | +0.88 / -0.76 | 0.96 | -2% | 47 | 0 | 0 |
-| base_random | 141 | -5.50 | 49% | -0.04 | +0.78 / -0.82 | 0.91 | -4% | 47 | 0 | 0 |
+| base_long | 150 | -103.78 | 35% | -0.31 | +0.64 / -0.84 | 0.42 | -49% | 36 | 0 | 0 |
+| base_momentum | 141 | +5.99 | 46% | -0.02 | +0.84 / -0.75 | 0.95 | -2% | 47 | 0 | 0 |
+| base_random | 145 | -4.70 | 49% | -0.03 | +0.77 / -0.80 | 0.92 | -4% | 47 | 0 | 0 |
 | base_rr | 10 | -5.79 | 40% | -0.10 | +1.00 / -0.84 | 0.80 | -10% | 0 | 0 | 0 |
-| base_trend | 78 | +19.37 | 56% | +0.16 | +0.85 / -0.75 | 1.48 | 16% | 33 | 0 | 0 |
-| council | 240 | -60.66 | 39% | -0.08 | +0.47 / -0.43 | 0.70 | -11% | 49 | 117 | 0 |
+| base_trend | 82 | +19.53 | 56% | +0.15 | +0.85 / -0.74 | 1.47 | 16% | 34 | 0 | 0 |
+| council | 257 | -71.06 | 39% | -0.09 | +0.47 / -0.43 | 0.68 | -12% | 53 | 124 | 0 |
 | council_ai3 | 7 | -37.28 | 43% | -0.05 | +1.03 / -0.86 | 0.90 | -5% | 3 | 0 | 0 |
-| council_code | 9 | +308.71 | 44% | +1.15 | +3.09 / -0.40 | 6.17 | 37% | 0 | 0 | 0 |
-| council_evolving | 106 | +189.51 | 47% | +0.09 | +0.70 / -0.44 | 1.41 | 10% | 29 | 30 | 0 |
+| council_code | 10 | +298.61 | 40% | +0.98 | +3.09 / -0.42 | 4.91 | 35% | 0 | 0 | 0 |
+| council_evolving | 107 | +179.32 | 47% | +0.09 | +0.70 / -0.44 | 1.38 | 10% | 29 | 30 | 0 |
 | council_ai2 | 15 | -117.09 | 13% | -0.38 | +1.10 / -0.61 | 0.28 | -124% | 1 | 0 | 0 |
-| council_planner | 16 | +3.50 | 44% | -0.02 | +1.82 / -1.45 | 0.98 | -2% | 1 | 1 | 0 |
+| council_planner | 17 | +4.84 | 47% | -0.01 | +1.62 / -1.45 | 0.99 | -1% | 1 | 1 | 0 |
 | council_rr | 8 | +9.14 | 38% | +0.14 | +2.09 / -1.04 | 1.21 | 8% | 0 | 0 | 0 |
-| council_rules | 117 | +44.93 | 62% | +0.17 | +0.77 / -0.78 | 1.57 | 17% | 51 | 0 | 0 |
+| council_rules | 123 | +47.16 | 62% | +0.17 | +0.75 / -0.75 | 1.60 | 18% | 52 | 0 | 0 |
 
 ### E5: simultaneous experiments
 
@@ -75,28 +75,25 @@ Simultaneous experiments: strategies tested next to the learning council, outsid
 - theses experiment (the Strategist agent's theses) ETHUSDT SHORT @ 1,434.37, stop 1,814.03, 2.0x, opened 2026-12-06T13:00+00:00 (E5)
 - theses experiment (the Strategist agent's theses) ETHUSDT SHORT @ 1,434.37, stop 1,814.03, 2.0x, opened 2026-12-06T13:00+00:00 (E5)
 - theses experiment (the Strategist agent's theses) ETHUSDT SHORT @ 1,434.37, stop 1,814.03, 2.0x, opened 2026-12-06T13:00+00:00 (E5)
-- council_rules SOLUSDT SHORT @ 61.91, stop 65.45, 1.0x, opened 2026-12-06T18:00+00:00 (E5)
-- base_momentum ETHUSDT LONG @ 1,426.75, stop 1,335.58, 1.0x, opened 2026-12-07T01:00+00:00 (E5)
-- base_long SOLUSDT LONG @ 60.61, stop 56.62, 1.0x, opened 2026-12-07T01:00+00:00 (E5)
-- base_momentum SOLUSDT LONG @ 60.61, stop 56.62, 1.0x, opened 2026-12-07T01:00+00:00 (E5)
-- base_random SOLUSDT SHORT @ 60.59, stop 64.58, 1.0x, opened 2026-12-07T01:00+00:00 (E5)
 - theses experiment (the Strategist agent's theses) BTCUSDT SHORT @ 47,207.06, stop 67,155.71, 2.0x, opened 2026-12-07T03:00+00:00 (E5)
 - theses experiment (the Strategist agent's theses) BTCUSDT SHORT @ 47,207.06, stop 67,155.71, 2.0x, opened 2026-12-07T03:00+00:00 (E5)
 - theses experiment (the Strategist agent's theses) BTCUSDT SHORT @ 47,207.06, stop 67,155.71, 2.0x, opened 2026-12-07T03:00+00:00 (E5)
-- council_evolving ETHUSDT SHORT @ 1,466.08, stop 1,559.51, 10.0x, opened 2026-12-07T04:00+00:00 (E5)
-- council_rules BTCUSDT SHORT @ 47,142.77, stop 50,293.30, 1.0x, opened 2026-12-07T04:00+00:00 (E5)
-- council_rules ETHUSDT SHORT @ 1,504.62, stop 1,580.07, 1.0x, opened 2026-12-07T09:00+00:00 (E5)
-- base_trend ETHUSDT SHORT @ 1,496.04, stop 1,571.49, 1.0x, opened 2026-12-07T10:00+00:00 (E5)
+- council_evolving ETHUSDT SHORT @ 1,466.08, stop 1,529.10, 5.0x, opened 2026-12-07T04:00+00:00 (E5)
 - theses experiment (the Strategist agent's theses) SOLUSDT SHORT @ 62.69, stop 77.20, 2.0x, opened 2026-12-07T10:00+00:00 (E5)
 - theses experiment (the Strategist agent's theses) SOLUSDT SHORT @ 62.69, stop 77.20, 2.0x, opened 2026-12-07T10:00+00:00 (E5)
 - theses experiment (the Strategist agent's theses) SOLUSDT SHORT @ 62.69, stop 77.20, 2.0x, opened 2026-12-07T10:00+00:00 (E5)
-- base_momentum BTCUSDT LONG @ 47,506.70, stop 44,907.62, 1.0x, opened 2026-12-07T11:00+00:00 (E5)
-- base_random BTCUSDT SHORT @ 47,487.70, stop 50,086.78, 1.0x, opened 2026-12-07T11:00+00:00 (E5)
-- base_trend BTCUSDT SHORT @ 47,500.50, stop 50,099.58, 1.0x, opened 2026-12-07T11:00+00:00 (E5)
-- trend experiment (a weekly trend rule) ETHUSDT SHORT @ 1,477.62, stop 1,755.09, 5.2x, opened 2026-12-07T12:00+00:00 (E5)
-- base_long ETHUSDT LONG @ 1,460.56, stop 1,386.99, 1.0x, opened 2026-12-07T14:00+00:00 (E5)
-- base_random ETHUSDT LONG @ 1,460.25, stop 1,386.68, 1.0x, opened 2026-12-07T14:00+00:00 (E5)
-- base_trend SOLUSDT SHORT @ 61.07, stop 63.41, 1.0x, opened 2026-12-07T14:00+00:00 (E5)
-- base_long BTCUSDT LONG @ 46,713.34, stop 44,237.88, 1.0x, opened 2026-12-07T15:00+00:00 (E5)
-- council BTCUSDT SHORT @ 47,716.55, stop 48,243.39, 2.0x, opened 2026-12-07T16:00+00:00 (E5)
-- council ETHUSDT SHORT @ 1,474.17, stop 1,488.68, 2.3x, opened 2026-12-07T16:00+00:00 (E5)
+- trend experiment (a weekly trend rule) ETHUSDT SHORT @ 1,477.62, stop 1,754.25, 5.2x, opened 2026-12-07T12:00+00:00 (E5)
+- base_momentum BTCUSDT SHORT @ 47,646.47, stop 49,484.71, 1.0x, opened 2026-12-08T11:00+00:00 (E5)
+- base_random BTCUSDT SHORT @ 47,664.07, stop 49,502.30, 1.0x, opened 2026-12-08T11:00+00:00 (E5)
+- base_trend BTCUSDT SHORT @ 47,664.07, stop 49,502.30, 1.0x, opened 2026-12-08T11:00+00:00 (E5)
+- base_trend ETHUSDT SHORT @ 1,453.82, stop 1,525.75, 1.0x, opened 2026-12-08T11:00+00:00 (E5)
+- base_long ETHUSDT LONG @ 1,448.11, stop 1,394.13, 1.0x, opened 2026-12-08T14:00+00:00 (E5)
+- base_random ETHUSDT SHORT @ 1,447.46, stop 1,525.08, 1.0x, opened 2026-12-08T14:00+00:00 (E5)
+- base_long BTCUSDT LONG @ 46,693.54, stop 44,550.50, 1.0x, opened 2026-12-08T15:00+00:00 (E5)
+- base_trend SOLUSDT SHORT @ 60.69, stop 63.30, 1.0x, opened 2026-12-08T19:00+00:00 (E5)
+- council_rules SOLUSDT SHORT @ 59.88, stop 63.27, 1.0x, opened 2026-12-08T21:00+00:00 (E5)
+- base_momentum ETHUSDT LONG @ 1,435.74, stop 1,388.11, 1.0x, opened 2026-12-09T02:00+00:00 (E5)
+- base_long SOLUSDT LONG @ 60.04, stop 58.22, 1.0x, opened 2026-12-09T02:00+00:00 (E5)
+- base_random SOLUSDT SHORT @ 60.02, stop 63.25, 1.0x, opened 2026-12-09T02:00+00:00 (E5)
+- base_momentum SOLUSDT LONG @ 59.65, stop 57.61, 1.0x, opened 2026-12-09T07:00+00:00 (E5)
+- council_rules BTCUSDT LONG @ 48,381.77, stop 45,795.79, 1.0x, opened 2026-12-09T09:00+00:00 (E5)
