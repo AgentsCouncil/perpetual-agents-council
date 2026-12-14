@@ -1,6 +1,6 @@
 # Side study: a code-only strategy swarm
 
-Generated 2026-12-09 09:44 UTC. Paper trading, virtual money. **This is a side study, not the council.**
+Generated 2026-12-14 11:51 UTC. Paper trading, virtual money. **This is a side study, not the council.**
 
 ## Where it came from
 
@@ -54,30 +54,31 @@ Trades opened since 2026-11-30, every account on the same days. Positions opened
 
 | account | closed trades | net result (USDT) | win rate | mean R per trade | difference vs `swarm_equal` (95% interval) | open now | open result now (USDT) |
 |---|---|---|---|---|---|---|---|
-| `swarm_equal` | 102 | -119.02 | 33% | -0.10 | - | 9 | +19.43 |
-| `swarm_alloc` | 58 | -28.45 | 29% | -0.05 | -0.45 to +0.57 | 7 | +46.12 |
-| `base_long` | 34 | -17.61 | 32% | -0.31 | -0.64 to +0.16 | 3 | +0.99 |
-| `base_momentum` | 33 | +16.86 | 64% | +0.25 | -0.09 to +0.78 | 3 | -0.21 |
-| `base_random` | 34 | +6.16 | 56% | +0.10 | -0.23 to +0.62 | 3 | -0.48 |
+| `swarm_equal` | 157 | -194.55 | 34% | -0.11 | - | 7 | +3.42 |
+| `swarm_alloc` | 82 | -114.92 | 29% | -0.11 | -0.40 to +0.39 | 6 | +29.44 |
+| `base_dca` | 0 | +0.00 | - | - | - | 1 | -1.99 |
+| `base_long` | 51 | -21.85 | 37% | -0.25 | -0.46 to +0.17 | 3 | -2.65 |
+| `base_momentum` | 50 | +7.65 | 52% | +0.09 | -0.15 to +0.52 | 3 | +1.09 |
+| `base_random` | 53 | -5.06 | 47% | -0.03 | -0.27 to +0.40 | 3 | +1.98 |
 | `base_rr` | 0 | +0.00 | - | - | - | 0 | - |
-| `base_trend` | 32 | +14.44 | 59% | +0.26 | -0.08 to +0.81 | 3 | +0.29 |
-| `council` | 67 | +0.55 | 45% | +0.00 | -0.22 to +0.43 | 0 | - |
-| `council_code` | 6 | +358.54 | 67% | +1.97 | +0.56 to +3.55 | 2 | +6.11 |
-| `council_evolving` | 23 | +7.63 | 35% | -0.14 | -0.59 to +0.63 | 13 | +122.72 |
-| `council_planner` | 7 | -9.35 | 29% | -0.51 | -1.32 to +0.40 | 0 | - |
+| `base_trend` | 49 | +14.29 | 55% | +0.17 | -0.05 to +0.61 | 3 | +3.67 |
+| `council` | 102 | -4.35 | 42% | -0.02 | -0.17 to +0.33 | 1 | +3.71 |
+| `council_code` | 8 | +302.85 | 50% | +1.30 | +0.09 to +2.95 | 3 | +91.12 |
+| `council_evolving` | 32 | +2.22 | 38% | -0.09 | -0.40 to +0.52 | 9 | +128.66 |
+| `council_planner` | 11 | -7.01 | 45% | -0.31 | -0.83 to +0.36 | 0 | - |
 | `council_rr` | 0 | +0.00 | - | - | - | 0 | - |
-| `council_rules` | 31 | +23.41 | 71% | +0.37 | +0.05 to +0.90 | 2 | -0.38 |
+| `council_rules` | 42 | +28.81 | 67% | +0.33 | +0.10 to +0.74 | 3 | +3.41 |
 
 ### The swarm's trades by strategy
 
 | strategy | `swarm_equal` trades | mean R | `swarm_alloc` trades | net USDT in `swarm_alloc` |
 |---|---|---|---|---|
-| `pullback` | 19 | -0.11 | 19 | -38.31 |
-| `fade_with_trend` | 13 | -0.32 | 7 | -13.98 |
-| `capitulation` | 17 | -0.34 | 0 | +0.00 |
-| `breakout` | 12 | -0.04 | 12 | -17.40 |
-| `range_revert` | 21 | -0.10 | 0 | +0.00 |
-| `trend_hold` | 20 | +0.21 | 20 | +41.23 |
+| `pullback` | 36 | -0.16 | 35 | -84.23 |
+| `fade_with_trend` | 24 | -0.30 | 7 | -13.98 |
+| `capitulation` | 19 | -0.15 | 0 | +0.00 |
+| `breakout` | 15 | -0.04 | 15 | -18.09 |
+| `range_revert` | 38 | -0.13 | 0 | +0.00 |
+| `trend_hold` | 25 | +0.13 | 25 | +1.36 |
 
 ## Reference: the council over its whole current test period (since 2026-11-05)
 
@@ -85,18 +86,20 @@ Not part of the comparison, which only counts trades opened since 2026-11-30. Sh
 
 | account | closed trades | net result (USDT) | mean R per trade | open now | open result now (USDT) |
 |---|---|---|---|---|---|
-| `alt_council` | 7 | -2.06 | -0.06 | 2 | +0.00 |
-| `base_long` | 150 | -103.78 | -0.31 | 3 | +0.99 |
-| `base_momentum` | 141 | +5.99 | -0.02 | 3 | -0.21 |
-| `base_random` | 145 | -4.70 | -0.03 | 3 | -0.48 |
+| `alt_code` | 1 | -5.04 | -1.01 | 6 | +0.00 |
+| `alt_council` | 18 | -4.92 | -0.05 | 3 | +0.00 |
+| `base_dca` | 0 | +0.00 | - | 1 | -1.99 |
+| `base_long` | 167 | -108.02 | -0.30 | 3 | -2.65 |
+| `base_momentum` | 158 | -3.22 | -0.04 | 3 | +1.09 |
+| `base_random` | 164 | -15.92 | -0.06 | 3 | +1.98 |
 | `base_rr` | 10 | -5.79 | -0.10 | 0 | - |
-| `base_trend` | 82 | +19.53 | +0.15 | 3 | +0.29 |
-| `council` | 257 | -71.06 | -0.09 | 2 | +27.22 |
-| `council_code` | 10 | +298.61 | +0.98 | 2 | +6.11 |
-| `council_evolving` | 156 | +62.67 | -0.01 | 17 | +212.82 |
-| `council_planner` | 17 | +4.84 | -0.01 | 0 | - |
+| `base_trend` | 99 | +19.38 | +0.13 | 3 | +3.67 |
+| `council` | 292 | -75.96 | -0.08 | 3 | +31.96 |
+| `council_code` | 12 | +242.92 | +0.70 | 3 | +91.12 |
+| `council_evolving` | 166 | +98.42 | +0.00 | 12 | +173.98 |
+| `council_planner` | 21 | +7.18 | +0.00 | 0 | - |
 | `council_rr` | 8 | +9.14 | +0.14 | 0 | - |
-| `council_rules` | 123 | +47.16 | +0.17 | 2 | -0.38 |
+| `council_rules` | 134 | +52.56 | +0.18 | 3 | +3.41 |
 
 ## Before the start: a test that is not evidence
 
@@ -104,13 +107,13 @@ The same rules simulated over the 100 days before 2026-11-30. The strategies wer
 
 | strategy | trades | mean R |
 |---|---|---|
-| `pullback` | 205 | -0.07 |
-| `fade_with_trend` | 136 | -0.01 |
-| `capitulation` | 83 | +0.06 |
-| `breakout` | 79 | +0.22 |
-| `range_revert` | 147 | -0.32 |
-| `trend_hold` | 103 | +0.19 |
-| equal weights | 753 | -0.03 |
-| with the allocator | 232 funded | sum +36.95R |
+| `pullback` | 193 | -0.05 |
+| `fade_with_trend` | 125 | -0.01 |
+| `capitulation` | 81 | +0.03 |
+| `breakout` | 76 | +0.23 |
+| `range_revert` | 139 | -0.29 |
+| `trend_hold` | 96 | +0.21 |
+| equal weights | 710 | -0.01 |
+| with the allocator | 226 funded | sum +45.14R |
 
 These two accounts are kept out of the council's [results](../RESULTS.md) and of what the council learns from its own trades: they are measured here, apart.

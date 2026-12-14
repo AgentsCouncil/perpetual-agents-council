@@ -1,6 +1,6 @@
 # PnL evolution
 
-Paper trading, virtual money. Each account started with 1,000 USDT. Current test period: epoch E5. Generated 2026-12-09 09:44 UTC.
+Paper trading, virtual money. Each account started with 1,000 USDT. Current test period: epoch E5. Generated 2026-12-14 11:51 UTC.
 
 Realized results only: open positions count when they close. The samples are too small to mean anything yet. `council_evolving` is the learning council (its board meetings only); the `experiment_` columns are the simultaneous experiments, apart.
 
@@ -44,7 +44,12 @@ Realized results only: open positions count when they close. The samples are too
 | 2026-12-06 | -3.40 | 0.00 | 0.00 | -2.72 | +1.75 | -0.20 | 0.00 | +1.06 | -2.86 | -14.63 | 0.00 |
 | 2026-12-07 | -4.99 | +18.74 | 0.00 | -3.60 | +2.98 | +2.74 | 0.00 | +1.29 | -4.48 | 0.00 | +20.06 |
 | 2026-12-08 | -2.87 | 0.00 | 0.00 | +1.42 | -1.15 | -0.76 | 0.00 | +0.23 | +0.15 | 0.00 | 0.00 |
-| 2026-12-09 | -0.43 | -10.20 | 0.00 | -0.16 | +0.51 | -0.10 | 0.00 | +0.56 | 0.00 | 0.00 | 0.00 |
-| **total** | **-71.06** | **+179.32** | **+9.14** | **+47.16** | **-103.78** | **+5.99** | **-5.79** | **-4.70** | **+19.53** | **-125.92** | **+9.27** |
+| 2026-12-09 | +0.16 | -18.01 | 0.00 | -1.77 | +2.11 | -0.13 | 0.00 | -8.37 | -6.92 | 0.00 | +41.16 |
+| 2026-12-10 | +1.20 | 0.00 | 0.00 | +1.15 | -5.04 | -5.22 | 0.00 | +2.05 | +7.76 | 0.00 | 0.00 |
+| 2026-12-11 | -1.80 | 0.00 | 0.00 | +4.57 | -3.20 | +1.41 | 0.00 | +3.13 | +4.38 | +2.40 | 0.00 |
+| 2026-12-12 | -0.32 | 0.00 | 0.00 | +2.32 | +2.63 | -3.54 | 0.00 | -0.70 | -4.43 | 0.00 | 0.00 |
+| 2026-12-13 | -6.07 | 0.00 | 0.00 | -0.68 | +1.46 | +0.57 | 0.00 | -2.08 | -0.93 | 0.00 | 0.00 |
+| 2026-12-14 | +1.49 | 0.00 | 0.00 | -0.36 | -1.69 | -2.41 | 0.00 | -4.69 | 0.00 | 0.00 | 0.00 |
+| **total** | **-75.96** | **+171.51** | **+9.14** | **+52.56** | **-108.02** | **-3.22** | **-5.79** | **-15.92** | **+19.38** | **-123.52** | **+50.43** |
 
 Every trade is listed in [results.json](results.json), and the summary by account in [RESULTS.md](RESULTS.md).

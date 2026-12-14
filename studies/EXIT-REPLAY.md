@@ -4,40 +4,40 @@ The same real board entries, replayed on 5-minute candles under each pre-listed 
 
 | policy | trades | expectancy (R) | win rate | total R | best trade (R) | still open |
 |---|---|---|---|---|---|---|
-| as_traded | 1150 | -0.027 | 45% | -30.74 | +8.13 | 0 |
-| engine_only | 1150 | -0.000 | 50% | -0.53 | +4.59 | 13 |
-| fixed_2r | 1150 | +0.011 | 43% | +12.65 | +1.99 | 13 |
-| trail_no_clock | 1150 | +0.259 | 44% | +297.63 | +17.71 | 63 |
-| trail_1r | 1150 | +0.184 | 51% | +212.10 | +18.21 | 53 |
-| trail_2r | 1150 | +0.332 | 39% | +381.84 | +17.21 | 91 |
-| half_then_trail | 1150 | +0.168 | 45% | +193.13 | +9.29 | 63 |
-| half_if_weak | 437 | +0.597 | 49% | +261.04 | +17.21 | 26 |
+| as_traded | 1285 | -0.032 | 44% | -41.55 | +8.13 | 0 |
+| engine_only | 1285 | -0.006 | 50% | -7.66 | +4.59 | 34 |
+| fixed_2r | 1285 | +0.002 | 43% | +2.83 | +1.99 | 35 |
+| trail_no_clock | 1285 | +0.203 | 44% | +261.09 | +17.71 | 116 |
+| trail_1r | 1285 | +0.145 | 51% | +186.81 | +18.21 | 83 |
+| trail_2r | 1285 | +0.264 | 40% | +339.31 | +17.21 | 146 |
+| half_then_trail | 1285 | +0.126 | 45% | +162.49 | +9.29 | 116 |
+| half_if_weak | 478 | +0.522 | 48% | +249.29 | +17.21 | 42 |
 
 The learning arm alone:
 
 | policy | trades | expectancy (R) | win rate | total R | best trade (R) | still open |
 |---|---|---|---|---|---|---|
-| as_traded | 117 | +0.077 | 47% | +9.03 | +5.22 | 0 |
-| engine_only | 117 | +0.082 | 51% | +9.62 | +4.59 | 2 |
-| fixed_2r | 117 | +0.118 | 48% | +13.84 | +1.99 | 1 |
-| trail_no_clock | 117 | +0.655 | 57% | +76.67 | +6.75 | 3 |
-| trail_1r | 117 | +0.393 | 61% | +46.02 | +6.49 | 2 |
-| trail_2r | 117 | +0.886 | 56% | +103.67 | +7.16 | 5 |
-| half_then_trail | 117 | +0.547 | 59% | +64.01 | +4.07 | 3 |
-| half_if_weak | 117 | +0.780 | 56% | +91.27 | +7.16 | 5 |
+| as_traded | 121 | +0.066 | 46% | +7.94 | +5.22 | 0 |
+| engine_only | 121 | +0.069 | 51% | +8.30 | +4.59 | 2 |
+| fixed_2r | 121 | +0.108 | 48% | +13.12 | +1.99 | 0 |
+| trail_no_clock | 121 | +0.622 | 56% | +75.26 | +6.75 | 3 |
+| trail_1r | 121 | +0.373 | 60% | +45.11 | +6.49 | 2 |
+| trail_2r | 121 | +0.841 | 55% | +101.76 | +7.16 | 5 |
+| half_then_trail | 121 | +0.517 | 58% | +62.51 | +4.07 | 3 |
+| half_if_weak | 121 | +0.742 | 55% | +89.78 | +7.16 | 5 |
 
 By the entry's vote strength (weak below 0.25): does a weak thesis do better taking half at its target?
 
 | thesis | trades | as traded | trail 2R behind | half at 1.5R, then trail | weak takes half, strong trails |
 |---|---|---|---|---|---|
-| weak | 144 | -0.128 | +0.425 | +0.227 | +0.227 |
-| strong | 293 | +0.031 | +0.779 | +0.470 | +0.779 |
+| weak | 160 | -0.119 | +0.326 | +0.151 | +0.151 |
+| strong | 318 | +0.015 | +0.708 | +0.432 | +0.708 |
 
 By the vote's last reading while open (weak below 0.25): does a weak thesis do better taking half at its target?
 
 | thesis | trades | as traded | trail 2R behind | half at 1.5R, then trail | weak takes half, strong trails |
 |---|---|---|---|---|---|
-| weak | 10 | +0.018 | +0.461 | +0.581 | - |
-| strong | 11 | +0.143 | -0.333 | -0.305 | - |
+| weak | 34 | -0.064 | -0.126 | -0.009 | - |
+| strong | 27 | +0.011 | -0.195 | -0.173 | - |
 
-Sample: 1150 trades. Below about 150 trades no policy difference is evidence; this table shows direction, not proof.
+Sample: 1285 trades. Below about 150 trades no policy difference is evidence; this table shows direction, not proof.
