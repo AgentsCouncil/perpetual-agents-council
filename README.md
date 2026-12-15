@@ -20,7 +20,7 @@ Details and the criteria for moving on: [ROADMAP.md](ROADMAP.md).
 
 ## Where we are
 
-Latest results of the current test period (epoch E5), generated 2026-12-14 11:51 UTC. Each account started
+Latest results of the current test period (epoch E5), generated 2026-12-15 09:47 UTC. Each account started
 with 1,000 virtual USDT. `council_evolving` is the learning council, the core of the project: its row counts only
 what its board meetings decided, the decisions published in the meeting minutes and on chain. The other accounts are
 simultaneous experiments and baselines, run to find what could be adapted to it.
@@ -28,24 +28,24 @@ simultaneous experiments and baselines, run to find what could be adapted to it.
 | account | closed trades | net result (USDT) | return | win rate | expected result per trade (R) |
 |---|---|---|---|---|---|
 | **`council_evolving` (the learning council)** | 110 | +171.51 | +17.15% | 46% | +0.08 |
-| `council` | 292 | -75.96 | -7.60% | 38% | -0.08 |
+| `council` | 300 | -75.34 | -7.53% | 39% | -0.08 |
 | `council_ai3` | 7 | -37.28 | -3.73% | 43% | -0.05 |
 | `council_code` | 12 | +242.92 | +24.29% | 33% | +0.70 |
 | `council_ai2` | 15 | -117.09 | -11.71% | 13% | -0.38 |
-| `council_planner` | 21 | +7.18 | +0.72% | 52% | +0.00 |
+| `council_planner` | 22 | +9.02 | +0.90% | 55% | +0.01 |
 | `council_rr` | 8 | +9.14 | +0.91% | 38% | +0.14 |
-| `council_rules` | 134 | +52.56 | +5.26% | 61% | +0.18 |
-| `base_long` | 167 | -108.02 | -10.80% | 37% | -0.30 |
-| `base_momentum` | 158 | -3.22 | -0.32% | 44% | -0.04 |
-| `base_random` | 164 | -15.92 | -1.59% | 47% | -0.06 |
+| `council_rules` | 138 | +62.64 | +6.26% | 62% | +0.20 |
+| `base_long` | 175 | -122.89 | -12.29% | 35% | -0.32 |
+| `base_momentum` | 162 | +1.79 | +0.18% | 45% | -0.03 |
+| `base_random` | 169 | -14.84 | -1.48% | 47% | -0.06 |
 | `base_rr` | 10 | -5.79 | -0.58% | 40% | -0.10 |
-| `base_trend` | 99 | +19.38 | +1.94% | 55% | +0.13 |
+| `base_trend` | 104 | +30.24 | +3.02% | 57% | +0.17 |
 
 **Simultaneous experiments.** Strategies tested next to the learning council, outside its meetings, to find what could later be adapted to it. Until the next epoch they size their positions from the learning arm's capital; their results never enter `council_evolving`'s numbers.
 
 | account | closed trades | net result (USDT) | return | win rate | expected result per trade (R) |
 |---|---|---|---|---|---|
-| `experiment_theses` (theses experiment) | 49 | -123.52 | -12.35% | 41% | -0.22 |
+| `experiment_theses` (theses experiment) | 52 | -130.21 | -13.02% | 38% | -0.23 |
 | `experiment_trend` (trend experiment) | 7 | +50.43 | +5.04% | 43% | +0.32 |
 
 **How to read this:** `council_code` leads every simple baseline both in net result (+242.92 USDT) and in expected result per trade (`council_code`, +0.70R); `council_ai2` is at -117.09 USDT. The samples are still far too small to mean anything: the current
