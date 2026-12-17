@@ -42,6 +42,7 @@ risk than the frozen one, each change as an experiment with its evidence written
 | risk by grade | A 7.5%, B 5%, C 2.5% of the balance to the stop; never above 10%; halved while the account is 25% or more under its peak |
 | one side of the board | at most 10% of the balance at risk on one side, all assets together (BTC, ETH and SOL stop together) |
 | exits | no half at the first target: the stop goes to entry at +1.5R and then trails 2R behind the best price, for up to 7 days |
+| account lock | from 2026-12-16, also on the code-only twin: when the open profit of the board's positions reaches 10% of the balance, their stops are raised until half of it is kept, the largest position in USDT first, each by at most 70% of its own open profit (60% for a coin after a volume climax). Stops never move back. Reviewed by code after 10 episodes |
 | size by cycle phase | prepared, not started: a side that has not paid in this phase of a bear market opens at half or a quarter ([studies](STUDIES.md)) |
 
 ## What the data says so far

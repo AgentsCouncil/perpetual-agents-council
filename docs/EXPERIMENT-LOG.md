@@ -83,6 +83,8 @@ its result in the loop report. What the first three weeks taught:
 | risk by grade | 7.5% / 5% / 2.5% of the balance to the stop for grades A / B / C, at most 10%, halved 25% under the peak, at most 10% on one side of the board | started 2026-11-25. In the replay, flat 10% risk ended at 716 from 1,000 with a 63% fall; by grade at 1,637 with a 23% fall |
 | cycle panel | the Manager agent reads BTC's place in its cycle as data ([studies](STUDIES.md)) | started 2026-11-25 |
 | size by cycle phase | a side that has not paid in this phase of a bear market opens smaller | prepared, not started |
+| account lock | one bounce hits every short at once, so the account's open profit is protected as a whole ([risk](RISK.md)) | started 2026-12-16 on the learning account and the code-only twin, by the founder's decision rather than by its test. On past trades it kept +141 USDT for the learning account and cut its worst fall from 29% to 19%, but it missed one of its own pre-set checks: two of the three largest accounts never reached the trigger. Code reviews it after 10 episodes and proposes switching it off if it costs money or the fall is not smaller |
+| strategy swarm | two private paper accounts run by six code strategies, no AI ([study](../studies/STRATEGY-SWARM.md)) | ended 2026-12-16 by the founder: both accounts lost money |
 
 Risk levels like these are possible only because this is paper money: the point is to learn what a
 well-founded trade can carry. They are not a recommendation for real capital.

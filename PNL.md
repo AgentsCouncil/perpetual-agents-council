@@ -1,6 +1,6 @@
 # PnL evolution
 
-Paper trading, virtual money. Each account started with 1,000 USDT. Current test period: epoch E5. Generated 2026-12-15 09:47 UTC.
+Paper trading, virtual money. Each account started with 1,000 USDT. Current test period: epoch E5. Generated 2026-12-16 21:52 UTC.
 
 Realized results only: open positions count when they close. The samples are too small to mean anything yet. `council_evolving` is the learning council (its board meetings only); the `experiment_` columns are the simultaneous experiments, apart.
 
@@ -50,7 +50,8 @@ Realized results only: open positions count when they close. The samples are too
 | 2026-12-12 | -0.32 | 0.00 | 0.00 | +2.32 | +2.63 | -3.54 | 0.00 | -0.70 | -4.43 | 0.00 | 0.00 |
 | 2026-12-13 | -6.07 | 0.00 | 0.00 | -0.68 | +1.46 | +0.57 | 0.00 | -2.08 | -0.93 | 0.00 | 0.00 |
 | 2026-12-14 | +3.76 | 0.00 | 0.00 | +6.04 | -14.47 | -0.88 | 0.00 | -4.73 | +7.29 | 0.00 | 0.00 |
-| 2026-12-15 | -1.65 | 0.00 | 0.00 | +3.68 | -2.08 | +3.48 | 0.00 | +1.12 | +3.57 | -6.69 | 0.00 |
-| **total** | **-75.34** | **+171.51** | **+9.14** | **+62.64** | **-122.89** | **+1.79** | **-5.79** | **-14.85** | **+30.24** | **-130.21** | **+50.43** |
+| 2026-12-15 | -13.84 | 0.00 | 0.00 | -0.85 | -0.22 | -4.11 | 0.00 | +2.16 | -4.23 | -6.69 | 0.00 |
+| 2026-12-16 | +1.42 | 0.00 | 0.00 | +0.98 | -5.97 | +5.83 | 0.00 | +3.31 | +5.99 | 0.00 | 0.00 |
+| **total** | **-86.11** | **+171.51** | **+9.14** | **+59.09** | **-126.99** | **+0.03** | **-5.79** | **-10.49** | **+28.43** | **-130.21** | **+50.43** |
 
 Every trade is listed in [results.json](results.json), and the summary by account in [RESULTS.md](RESULTS.md).
